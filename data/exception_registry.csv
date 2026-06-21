@@ -1,0 +1,601 @@
+exception_id,requester_name,requester_email,department,exception_type,justification,request_date,expiry_date,duration_days,approver_name,status,risk_level,is_renewed
+EXC00000,Steven Brown,steven.brown@company.com,IT,Access_Exception,Business requirement for testing,18-03-2026,24-06-2026,220,Thomas Xu,Expiring_Soon,Medium,False
+EXC00001,Edward Rodriguez,edward.rodriguez@company.com,Operations,Access_Exception,Business requirement for maintenance,20-10-2025,05-04-2027,31,Joshua Patel,Revoked,High,False
+EXC00002,Elena Miller,elena.miller@company.com,Security,Password_Policy_Exception,Business requirement for troubleshooting,08-03-2026,01-04-2026,239,Meera Iyer,Active,Low,True
+EXC00003,Anthony Reilly,anthony.reilly@company.com,Finance,Access_Exception,Business requirement for troubleshooting,04-06-2025,27-06-2026,285,Jacob Lee,Expiring_Soon,Low,True
+EXC00004,Larry Singh,larry.singh@company.com,Finance,Data_Export_Exception,Business requirement for troubleshooting,14-08-2025,12-08-2026,322,Nisha Guo,Revoked,Low,False
+EXC00005,Raja Bernard,raja.bernard@company.com,IT,Password_Policy_Exception,Business requirement for testing,19-07-2025,16-06-2026,283,Timothy Davis,Expiring_Soon,Medium,False
+EXC00006,Stephen White,stephen.white@company.com,Sales,Password_Policy_Exception,Business requirement for troubleshooting,03-02-2026,26-07-2026,174,David Wang,Revoked,Low,False
+EXC00007,Pooja Mishra,pooja.mishra@company.com,IT,Access_Exception,Business requirement for maintenance,08-03-2026,03-08-2026,154,Raja Quinn,Pending_Review,Low,False
+EXC00008,Sophia Colombo,sophia.colombo@company.com,IT,Firewall_Rule_Exception,Business requirement for testing,23-01-2026,11-05-2026,130,Charles Iyer,Expired,Medium,True
+EXC00009,Gary Dubois,gary.dubois@company.com,Sales,Encryption_Waiver,Business requirement for troubleshooting,10-02-2026,19-06-2026,41,Vikram Martin,Revoked,High,True
+EXC00010,Ryan Robinson,ryan.robinson@company.com,Operations,Firewall_Rule_Exception,Business requirement for compliance,02-10-2025,29-01-2027,38,Stephen Jo,Revoked,Low,False
+EXC00011,Jacob Gupta,jacob.gupta@company.com,Finance,Data_Export_Exception,Business requirement for maintenance,02-10-2025,29-03-2027,50,Riya Becker,Active,Medium,False
+EXC00012,Nicholas Kelly,nicholas.kelly@company.com,Finance,Firewall_Rule_Exception,Business requirement for compliance,05-10-2025,28-05-2026,311,Joshua Reilly,Revoked,Low,False
+EXC00013,Mark Choi,mark.choi@company.com,Finance,Access_Exception,Business requirement for testing,21-03-2026,04-04-2027,329,Deepika Park,Expired,Medium,False
+EXC00014,Mark Han,mark.han@company.com,Finance,Encryption_Waiver,Business requirement for development,19-02-2026,26-06-2026,185,Richard Pillai,Active,Medium,False
+EXC00015,Matthew Ramirez,matthew.ramirez@company.com,IT,Encryption_Waiver,Business requirement for troubleshooting,18-11-2025,22-10-2026,284,Christopher Garcia,Active,High,False
+EXC00016,Elena Rizzo,elena.rizzo@company.com,Sales,Access_Exception,Business requirement for compliance,01-07-2025,01-05-2026,184,Ryan Jang,Revoked,High,False
+EXC00017,Brian Taylor,brian.taylor@company.com,IT,MFA_Exemption,Business requirement for troubleshooting,04-01-2026,12-06-2026,19,Raja Becker,Pending_Review,Medium,False
+EXC00018,Maria Park,maria.park@company.com,Operations,Access_Exception,Business requirement for testing,25-12-2025,27-02-2027,164,Paul Murphy,Expired,Medium,False
+EXC00019,Harsh White,harsh.white@company.com,Finance,MFA_Exemption,Business requirement for troubleshooting,24-01-2026,04-06-2026,293,James Bernard,Expiring_Soon,Low,True
+EXC00020,Edward Guo,edward.guo@company.com,Finance,Data_Export_Exception,Business requirement for troubleshooting,29-07-2025,13-07-2026,252,Brian Perez,Pending_Review,High,True
+EXC00021,Joshua Singh,joshua.singh@company.com,Finance,Firewall_Rule_Exception,Business requirement for maintenance,19-12-2025,17-12-2026,359,Amara Dubois,Active,Low,True
+EXC00022,Elena Hoffmann,elena.hoffmann@company.com,Sales,Encryption_Waiver,Business requirement for development,08-02-2026,12-09-2026,353,Karan Jang,Expiring_Soon,Critical,False
+EXC00023,Rajesh Sun,rajesh.sun@company.com,Finance,Access_Exception,Business requirement for maintenance,07-11-2025,18-04-2026,164,Donald Weber,Expired,Medium,False
+EXC00024,Nikhil Xu,nikhil.xu@company.com,Finance,Firewall_Rule_Exception,Business requirement for maintenance,24-07-2025,11-09-2026,47,Jeffrey Rossi,Active,Critical,True
+EXC00025,Daniel Das,daniel.das@company.com,Sales,MFA_Exemption,Business requirement for development,10-11-2025,07-05-2026,36,Stephen Yang,Active,Medium,True
+EXC00026,Matthew Quinn,matthew.quinn@company.com,Finance,Access_Exception,Business requirement for development,24-09-2025,16-04-2027,286,Zainab Verma,Revoked,Medium,False
+EXC00027,William Russo,william.russo@company.com,Security,MFA_Exemption,Business requirement for maintenance,22-03-2026,19-04-2027,266,Joshua Lee,Pending_Review,Low,True
+EXC00028,Thomas Sanchez,thomas.sanchez@company.com,HR,Password_Policy_Exception,Business requirement for testing,11-11-2025,01-03-2027,27,Nikhil Nair,Pending_Review,Medium,False
+EXC00029,Ryan Martin,ryan.martin@company.com,Finance,MFA_Exemption,Business requirement for compliance,13-05-2025,18-07-2026,47,Matthew Connor,Expired,Low,True
+EXC00030,Neha Han,neha.han@company.com,HR,Password_Policy_Exception,Business requirement for maintenance,26-02-2026,21-07-2026,323,Raja Rodriguez,Expired,Medium,False
+EXC00031,Timothy Jones,timothy.jones@company.com,IT,Password_Policy_Exception,Business requirement for compliance,15-01-2026,12-07-2026,222,Matthew Das,Pending_Review,Medium,True
+EXC00032,Shruti Weber,shruti.weber@company.com,Finance,Password_Policy_Exception,Business requirement for troubleshooting,19-05-2025,29-03-2026,170,Aisha Han,Expired,Low,False
+EXC00033,Harsh He,harsh.he@company.com,IT,Password_Policy_Exception,Business requirement for troubleshooting,04-02-2026,02-08-2026,239,Fatima Fischer,Revoked,Medium,False
+EXC00034,Aisha Meyer,aisha.meyer@company.com,HR,Encryption_Waiver,Business requirement for compliance,05-02-2026,10-01-2027,156,Anjali Liu,Revoked,Low,False
+EXC00035,Matthew Han,matthew.han@company.com,IT,Encryption_Waiver,Business requirement for testing,14-09-2025,18-09-2026,98,Matthew Hernandez,Active,Medium,False
+EXC00036,Jeffrey Ramirez,jeffrey.ramirez@company.com,Sales,MFA_Exemption,Business requirement for troubleshooting,05-04-2026,26-08-2026,20,Diya Perez,Pending_Review,High,False
+EXC00037,Anthony Brown,anthony.brown@company.com,IT,Encryption_Waiver,Business requirement for troubleshooting,23-06-2025,02-07-2026,105,Robert Thompson,Pending_Review,Low,False
+EXC00038,Aisha Singh,aisha.singh@company.com,Operations,Password_Policy_Exception,Business requirement for troubleshooting,31-01-2026,22-07-2026,312,Fatima Bhat,Revoked,High,True
+EXC00039,Christopher Rao,christopher.rao@company.com,Operations,MFA_Exemption,Business requirement for testing,03-06-2025,16-10-2026,284,Fatima Ferrari,Expiring_Soon,Low,False
+EXC00040,Donald Choi,donald.choi@company.com,Operations,Data_Export_Exception,Business requirement for maintenance,23-06-2025,12-10-2026,86,Nikhil Park,Active,Low,False
+EXC00041,Thomas Thompson,thomas.thompson@company.com,Finance,Access_Exception,Business requirement for maintenance,25-05-2025,18-11-2026,39,Donald Harris,Active,Medium,False
+EXC00042,Diya Iyer,diya.iyer@company.com,Security,Firewall_Rule_Exception,Business requirement for maintenance,05-09-2025,06-05-2026,61,Nisha Esposito,Expiring_Soon,Medium,False
+EXC00043,Christopher Bianchi,christopher.bianchi@company.com,HR,Access_Exception,Business requirement for maintenance,07-01-2026,25-11-2026,348,Charles Gupta,Expiring_Soon,Low,True
+EXC00044,Joseph Schneider,joseph.schneider@company.com,IT,Firewall_Rule_Exception,Business requirement for maintenance,05-12-2025,18-04-2026,163,Fatima Robinson,Revoked,Low,False
+EXC00045,Riya Wagner,riya.wagner@company.com,Security,Firewall_Rule_Exception,Business requirement for compliance,03-06-2025,17-11-2026,188,Isha Martin,Active,Medium,False
+EXC00046,Deepika Lee,deepika.lee@company.com,Security,MFA_Exemption,Business requirement for compliance,17-05-2025,23-10-2026,308,Vikram Romano,Expired,Low,False
+EXC00047,Timothy Meyer,timothy.meyer@company.com,Security,MFA_Exemption,Business requirement for maintenance,24-03-2026,08-01-2027,31,Rajesh White,Revoked,High,True
+EXC00048,Nikhil Weber,nikhil.weber@company.com,Sales,Password_Policy_Exception,Business requirement for compliance,26-07-2025,15-08-2026,343,George Lee,Revoked,Low,True
+EXC00049,Leila Williams,leila.williams@company.com,Operations,Encryption_Waiver,Business requirement for compliance,06-11-2025,22-10-2026,160,William Rao,Pending_Review,Low,False
+EXC00050,Jeffrey Quinn,jeffrey.quinn@company.com,Finance,Encryption_Waiver,Business requirement for testing,20-01-2026,27-01-2027,193,Gary Mishra,Pending_Review,Medium,False
+EXC00051,Jeffrey Smith,jeffrey.smith@company.com,IT,MFA_Exemption,Business requirement for testing,27-02-2026,24-10-2026,196,Charles Romano,Pending_Review,Medium,False
+EXC00052,Aditya Hernandez,aditya.hernandez@company.com,Operations,MFA_Exemption,Business requirement for compliance,30-08-2025,19-01-2027,176,Charles Thompson,Active,Medium,False
+EXC00053,Leila Singh,leila.singh@company.com,Security,Firewall_Rule_Exception,Business requirement for compliance,24-03-2026,21-12-2026,144,Elena Wilson,Expired,High,False
+EXC00054,Kenneth Martinez,kenneth.martinez@company.com,Security,Data_Export_Exception,Business requirement for compliance,22-08-2025,12-10-2026,35,Yuki Robinson,Expired,Medium,False
+EXC00055,Andrew Han,andrew.han@company.com,Security,Encryption_Waiver,Business requirement for testing,12-07-2025,05-07-2026,343,Harsh Sanchez,Pending_Review,Low,False
+EXC00056,Larry Thomas,larry.thomas@company.com,IT,MFA_Exemption,Business requirement for maintenance,09-03-2026,25-02-2027,253,Riya Reilly,Expiring_Soon,Medium,False
+EXC00057,Stephen Kelly,stephen.kelly@company.com,IT,MFA_Exemption,Business requirement for development,09-01-2026,01-04-2027,232,Zainab Durand,Revoked,High,True
+EXC00058,Christopher Pillai,christopher.pillai@company.com,Finance,Encryption_Waiver,Business requirement for development,02-02-2026,20-03-2027,33,Diya Gupta,Expiring_Soon,Low,False
+EXC00059,Riya Park,riya.park@company.com,IT,Firewall_Rule_Exception,Business requirement for compliance,07-04-2026,18-06-2026,103,Aisha Jones,Pending_Review,Medium,True
+EXC00060,Rohan Gonzalez,rohan.gonzalez@company.com,Sales,Access_Exception,Business requirement for development,25-10-2025,27-09-2026,55,Rohan Gupta,Revoked,High,False
+EXC00061,Vikram Hoffmann,vikram.hoffmann@company.com,Sales,MFA_Exemption,Business requirement for troubleshooting,12-04-2026,22-03-2026,34,Nicholas Hoffmann,Expired,Low,False
+EXC00062,Charles Jackson,charles.jackson@company.com,IT,Data_Export_Exception,Business requirement for testing,04-12-2025,19-02-2027,135,Ronald Martin,Pending_Review,Low,False
+EXC00063,Edward Patel,edward.patel@company.com,Security,Password_Policy_Exception,Business requirement for troubleshooting,10-07-2025,29-12-2026,345,Anjali Sullivan,Pending_Review,Medium,False
+EXC00064,Matthew Reilly,matthew.reilly@company.com,Sales,Firewall_Rule_Exception,Business requirement for maintenance,30-04-2025,01-02-2027,62,Shruti Kumar,Revoked,Medium,True
+EXC00065,Andrew Quinn,andrew.quinn@company.com,IT,Password_Policy_Exception,Business requirement for testing,16-09-2025,02-08-2026,255,Larry Rossi,Revoked,Medium,False
+EXC00066,George Xu,george.xu@company.com,Security,Data_Export_Exception,Business requirement for compliance,24-07-2025,11-02-2027,129,Anjali Bernard,Revoked,Critical,True
+EXC00067,George Meyer,george.meyer@company.com,HR,Password_Policy_Exception,Business requirement for maintenance,10-12-2025,24-06-2026,176,Michael Brown,Expiring_Soon,High,True
+EXC00068,Harsh Rao,harsh.rao@company.com,Sales,Data_Export_Exception,Business requirement for maintenance,28-03-2026,09-05-2026,240,Thomas Sanchez,Revoked,Medium,False
+EXC00069,Sanjana Singh,sanjana.singh@company.com,Finance,Firewall_Rule_Exception,Business requirement for compliance,09-06-2025,07-03-2027,314,Maria Esposito,Expiring_Soon,Medium,False
+EXC00070,Rajesh Becker,rajesh.becker@company.com,Finance,Firewall_Rule_Exception,Business requirement for compliance,29-10-2025,18-07-2026,348,Larry Lim,Expired,Low,False
+EXC00071,George Liu,george.liu@company.com,HR,Encryption_Waiver,Business requirement for troubleshooting,31-07-2025,02-04-2026,133,Jason Weber,Active,High,True
+EXC00072,Pooja Huang,pooja.huang@company.com,Finance,Password_Policy_Exception,Business requirement for development,18-11-2025,03-01-2027,278,Deepika Harris,Active,Medium,False
+EXC00073,Gary Wang,gary.wang@company.com,Security,Encryption_Waiver,Business requirement for testing,04-02-2026,10-12-2026,336,Joshua Rao,Expiring_Soon,Medium,False
+EXC00074,Raja Murphy,raja.murphy@company.com,Sales,Password_Policy_Exception,Business requirement for development,10-04-2026,15-07-2026,307,Eric Wilson,Active,High,False
+EXC00075,Nikhil Connor,nikhil.connor@company.com,Finance,Access_Exception,Business requirement for maintenance,14-02-2026,18-04-2026,144,Riya Harris,Expired,High,True
+EXC00076,Leila Das,leila.das@company.com,HR,MFA_Exemption,Business requirement for testing,14-02-2026,25-07-2026,187,Brian Sharma,Expired,High,False
+EXC00077,Rohan Connor,rohan.connor@company.com,Sales,Password_Policy_Exception,Business requirement for compliance,03-12-2025,30-07-2026,333,Christopher Rizzo,Revoked,Medium,False
+EXC00078,Sophia Murphy,sophia.murphy@company.com,Security,MFA_Exemption,Business requirement for maintenance,17-07-2025,21-11-2026,197,Anjali Williams,Active,Medium,False
+EXC00079,Xiulan Singh,xiulan.singh@company.com,IT,Data_Export_Exception,Business requirement for maintenance,15-06-2025,04-04-2027,276,Thomas Das,Revoked,Low,True
+EXC00080,Shruti Lopez,shruti.lopez@company.com,HR,Encryption_Waiver,Business requirement for compliance,12-09-2025,28-03-2027,113,Brian Hoffmann,Expired,Low,False
+EXC00081,Matthew Patel,matthew.patel@company.com,IT,MFA_Exemption,Business requirement for troubleshooting,02-11-2025,20-11-2026,40,Isha Perez,Expiring_Soon,Low,False
+EXC00082,Fatima Murphy,fatima.murphy@company.com,Sales,Firewall_Rule_Exception,Business requirement for troubleshooting,03-12-2025,16-01-2027,28,Rohan Becker,Expired,Low,False
+EXC00083,David Kelly,david.kelly@company.com,Security,MFA_Exemption,Business requirement for testing,02-06-2025,11-01-2027,62,Larry Patel,Revoked,Low,True
+EXC00084,Jeffrey Muller,jeffrey.muller@company.com,Sales,MFA_Exemption,Business requirement for development,24-06-2025,10-06-2026,277,Fatima Reilly,Active,High,True
+EXC00085,Gary Kelly,gary.kelly@company.com,Sales,Password_Policy_Exception,Business requirement for maintenance,01-02-2026,08-04-2027,168,Robert Durand,Pending_Review,Low,False
+EXC00086,Harsh Wilson,harsh.wilson@company.com,Sales,Password_Policy_Exception,Business requirement for maintenance,29-12-2025,16-04-2027,305,Sophia Hwang,Expired,Low,False
+EXC00087,Kenneth Smith,kenneth.smith@company.com,Security,Encryption_Waiver,Business requirement for testing,07-12-2025,10-01-2027,242,Yuki Rizzo,Active,Medium,False
+EXC00088,Ryan Chen,ryan.chen@company.com,Finance,MFA_Exemption,Business requirement for testing,17-07-2025,12-09-2026,35,Christopher Singh,Expired,Low,True
+EXC00089,Larry Nair,larry.nair@company.com,Operations,Data_Export_Exception,Business requirement for testing,14-11-2025,16-09-2026,86,Timothy Davis,Revoked,High,False
+EXC00090,Amara Ghosh,amara.ghosh@company.com,Sales,Password_Policy_Exception,Business requirement for troubleshooting,23-08-2025,04-03-2027,136,Deepika Martinez,Revoked,Critical,False
+EXC00091,Karan Sun,karan.sun@company.com,Security,Encryption_Waiver,Business requirement for maintenance,25-09-2025,14-04-2026,331,Elena Becker,Expiring_Soon,Low,True
+EXC00092,Sanjana Schulz,sanjana.schulz@company.com,Security,Password_Policy_Exception,Business requirement for development,17-04-2026,16-06-2026,92,Aditya O'Brien,Revoked,Low,False
+EXC00093,Nadia Wilson,nadia.wilson@company.com,HR,Data_Export_Exception,Business requirement for development,18-06-2025,20-01-2027,134,Edward Young,Revoked,Low,False
+EXC00094,Eric Wagner,eric.wagner@company.com,Sales,Access_Exception,Business requirement for testing,24-11-2025,29-03-2026,323,Amitabh Hwang,Revoked,Medium,False
+EXC00095,Pooja Davis,pooja.davis@company.com,Security,Access_Exception,Business requirement for compliance,03-10-2025,02-10-2026,203,Arjun Schneider,Expired,Medium,False
+EXC00096,Anthony Muller,anthony.muller@company.com,Finance,Access_Exception,Business requirement for development,15-09-2025,18-11-2026,259,Raja Reilly,Expiring_Soon,Medium,False
+EXC00097,Pooja Das,pooja.das@company.com,Finance,Access_Exception,Business requirement for maintenance,10-10-2025,17-08-2026,326,Joshua Yang,Revoked,Medium,True
+EXC00098,Anthony Russo,anthony.russo@company.com,Security,Firewall_Rule_Exception,Business requirement for troubleshooting,16-04-2026,11-02-2027,334,Mark Murphy,Active,Low,True
+EXC00099,Anthony Martinez,anthony.martinez@company.com,Finance,Firewall_Rule_Exception,Business requirement for troubleshooting,10-11-2025,25-05-2026,198,Anthony Becker,Pending_Review,Medium,False
+EXC00100,Vikram Mishra,vikram.mishra@company.com,Security,Password_Policy_Exception,Business requirement for development,10-01-2026,24-12-2026,146,Zainab Murphy,Pending_Review,Medium,True
+EXC00101,Eric Young,eric.young@company.com,IT,MFA_Exemption,Business requirement for compliance,19-10-2025,01-06-2026,338,Harsh Nair,Pending_Review,High,True
+EXC00102,Harsh Martinez,harsh.martinez@company.com,Operations,MFA_Exemption,Business requirement for development,13-10-2025,11-01-2027,56,Deepika O'Brien,Active,High,False
+EXC00103,Ronald Das,ronald.das@company.com,HR,Firewall_Rule_Exception,Business requirement for development,12-12-2025,29-01-2027,343,Eric Jang,Revoked,Low,True
+EXC00104,Nadia Kang,nadia.kang@company.com,Operations,Access_Exception,Business requirement for compliance,18-03-2026,28-11-2026,243,Joshua Wang,Pending_Review,Low,False
+EXC00105,Nicholas Ramirez,nicholas.ramirez@company.com,Security,Data_Export_Exception,Business requirement for maintenance,20-07-2025,10-02-2027,255,Ryan Ramirez,Active,High,False
+EXC00106,Zainab Johnson,zainab.johnson@company.com,Sales,MFA_Exemption,Business requirement for troubleshooting,27-08-2025,25-01-2027,136,Eric Yang,Active,Medium,True
+EXC00107,Ryan Iyer,ryan.iyer@company.com,Sales,Password_Policy_Exception,Business requirement for maintenance,02-07-2025,13-10-2026,215,Leila Bernard,Pending_Review,Low,False
+EXC00108,Xiulan Perez,xiulan.perez@company.com,HR,MFA_Exemption,Business requirement for development,16-09-2025,15-03-2027,244,Anthony Xu,Active,Low,True
+EXC00109,Robert Russo,robert.russo@company.com,Security,Password_Policy_Exception,Business requirement for maintenance,18-04-2026,17-01-2027,179,Christopher Quinn,Pending_Review,High,False
+EXC00110,Diya Meyer,diya.meyer@company.com,Sales,Access_Exception,Business requirement for testing,12-07-2025,06-07-2026,320,Varun Reilly,Pending_Review,Low,False
+EXC00111,Matthew Gupta,matthew.gupta@company.com,HR,MFA_Exemption,Business requirement for maintenance,24-04-2025,02-10-2026,31,Ryan Young,Expired,Low,True
+EXC00112,Joseph Kelly,joseph.kelly@company.com,Sales,MFA_Exemption,Business requirement for maintenance,18-11-2025,13-05-2026,246,Maria Lopez,Expired,Medium,False
+EXC00113,Pooja Hernandez,pooja.hernandez@company.com,HR,Access_Exception,Business requirement for maintenance,19-01-2026,26-03-2026,200,Timothy Petit,Expired,Low,False
+EXC00114,Robert Rodriguez,robert.rodriguez@company.com,Finance,Password_Policy_Exception,Business requirement for compliance,11-06-2025,22-12-2026,234,Leila Becker,Active,Medium,True
+EXC00115,Matthew Iyer,matthew.iyer@company.com,Sales,Password_Policy_Exception,Business requirement for compliance,11-02-2026,03-12-2026,170,Riya Rizzo,Expiring_Soon,Medium,False
+EXC00116,Thomas Schmidt,thomas.schmidt@company.com,Security,Data_Export_Exception,Business requirement for maintenance,10-08-2025,21-05-2026,40,Sofia Esposito,Expiring_Soon,Low,False
+EXC00117,Zainab Rizzo,zainab.rizzo@company.com,Security,Access_Exception,Business requirement for maintenance,09-08-2025,07-12-2026,224,Aditya Bhat,Revoked,Low,False
+EXC00118,Nikhil Martin,nikhil.martin@company.com,IT,Access_Exception,Business requirement for troubleshooting,08-09-2025,14-02-2027,261,Xiulan Kim,Revoked,Low,True
+EXC00119,Deepika Rodriguez,deepika.rodriguez@company.com,Finance,Data_Export_Exception,Business requirement for troubleshooting,20-12-2025,09-10-2026,292,Amara Wilson,Pending_Review,High,False
+EXC00120,Jacob Kelly,jacob.kelly@company.com,Operations,Firewall_Rule_Exception,Business requirement for compliance,07-11-2025,06-05-2026,264,Nicholas Gupta,Revoked,Low,False
+EXC00121,Leila Thomas,leila.thomas@company.com,Finance,Firewall_Rule_Exception,Business requirement for development,04-09-2025,05-01-2027,131,Robert Rossi,Active,Medium,False
+EXC00122,Priya Wilson,priya.wilson@company.com,Security,Firewall_Rule_Exception,Business requirement for troubleshooting,21-12-2025,18-10-2026,77,Matthew Thomas,Pending_Review,High,False
+EXC00123,Sanjana Nair,sanjana.nair@company.com,HR,Firewall_Rule_Exception,Business requirement for testing,24-03-2026,25-03-2027,97,Zainab Dubois,Pending_Review,Low,False
+EXC00124,Eric Sullivan,eric.sullivan@company.com,Finance,Access_Exception,Business requirement for maintenance,13-09-2025,16-06-2026,280,Stephen Williams,Revoked,Low,True
+EXC00125,Sofia Reilly,sofia.reilly@company.com,HR,MFA_Exemption,Business requirement for development,05-01-2026,28-06-2026,80,Joshua Jones,Active,Medium,True
+EXC00126,Leila Schneider,leila.schneider@company.com,Operations,Firewall_Rule_Exception,Business requirement for testing,20-03-2026,11-04-2027,233,Leila Muller,Pending_Review,High,False
+EXC00127,Rohan Das,rohan.das@company.com,HR,Password_Policy_Exception,Business requirement for maintenance,16-09-2025,21-03-2026,118,Rajesh Robinson,Expired,Medium,False
+EXC00128,Meera Miller,meera.miller@company.com,Operations,Access_Exception,Business requirement for development,15-09-2025,10-04-2027,194,Aditya Esposito,Pending_Review,Low,False
+EXC00129,Nadia Lewis,nadia.lewis@company.com,IT,Encryption_Waiver,Business requirement for testing,12-08-2025,21-06-2026,362,Daniel Young,Active,High,False
+EXC00130,Brian Kim,brian.kim@company.com,HR,Password_Policy_Exception,Business requirement for development,29-04-2025,29-06-2026,268,Steven Robinson,Expired,Low,False
+EXC00131,Rajesh Yang,rajesh.yang@company.com,Operations,Access_Exception,Business requirement for compliance,31-03-2026,03-11-2026,360,Rohan Huang,Expiring_Soon,Medium,False
+EXC00132,Ronald Harris,ronald.harris@company.com,Operations,MFA_Exemption,Business requirement for maintenance,11-12-2025,12-04-2026,188,William Sullivan,Expired,Critical,True
+EXC00133,Jacob Menon,jacob.menon@company.com,HR,Firewall_Rule_Exception,Business requirement for testing,08-07-2025,30-05-2026,130,Matthew Johnson,Expired,Low,False
+EXC00134,Steven Rao,steven.rao@company.com,Operations,Access_Exception,Business requirement for maintenance,18-01-2026,29-04-2026,79,Daniel Taylor,Expiring_Soon,Low,False
+EXC00135,Rohan Choi,rohan.choi@company.com,Operations,MFA_Exemption,Business requirement for development,13-07-2025,11-01-2027,352,Raja Kang,Expired,Low,False
+EXC00136,Eric Sun,eric.sun@company.com,Sales,Password_Policy_Exception,Business requirement for compliance,20-06-2025,10-07-2026,174,Michael Lopez,Pending_Review,High,True
+EXC00137,Donald Romano,donald.romano@company.com,Security,Data_Export_Exception,Business requirement for troubleshooting,28-11-2025,16-05-2026,354,Aisha Reddy,Active,Low,True
+EXC00138,Jacob Murphy,jacob.murphy@company.com,Operations,Data_Export_Exception,Business requirement for testing,04-01-2026,08-11-2026,18,Neha Kumar,Active,Medium,False
+EXC00139,Isha Choi,isha.choi@company.com,Operations,Password_Policy_Exception,Business requirement for compliance,23-08-2025,14-05-2026,191,Fatima Sharma,Expired,Low,True
+EXC00140,Fatima Ramirez,fatima.ramirez@company.com,IT,Encryption_Waiver,Business requirement for troubleshooting,02-11-2025,11-03-2027,255,Larry Clark,Expiring_Soon,Low,True
+EXC00141,Aisha Choi,aisha.choi@company.com,IT,Access_Exception,Business requirement for troubleshooting,01-11-2025,23-04-2026,322,Ronald Ramirez,Pending_Review,Medium,True
+EXC00142,Isha Iyer,isha.iyer@company.com,Security,Firewall_Rule_Exception,Business requirement for development,27-10-2025,26-12-2026,289,Shruti Reilly,Expired,Low,False
+EXC00143,Richard Young,richard.young@company.com,Security,MFA_Exemption,Business requirement for troubleshooting,26-06-2025,12-12-2026,185,Joshua Fischer,Revoked,High,True
+EXC00144,Michael Pillai,michael.pillai@company.com,Sales,Firewall_Rule_Exception,Business requirement for compliance,08-04-2026,16-04-2027,321,Sophia Sun,Pending_Review,Critical,True
+EXC00145,Meera Guo,meera.guo@company.com,Sales,MFA_Exemption,Business requirement for compliance,09-07-2025,06-04-2027,127,Richard Young,Pending_Review,Low,False
+EXC00146,Jonathan Brown,jonathan.brown@company.com,Operations,MFA_Exemption,Business requirement for maintenance,03-08-2025,22-08-2026,257,Ryan Burke,Revoked,Medium,False
+EXC00147,Harsh Bianchi,harsh.bianchi@company.com,Security,MFA_Exemption,Business requirement for compliance,11-06-2025,01-11-2026,176,Andrew Dubois,Active,Low,False
+EXC00148,Jason White,jason.white@company.com,Finance,Encryption_Waiver,Business requirement for troubleshooting,16-08-2025,24-06-2026,260,Mark Sullivan,Expired,Low,False
+EXC00149,Stephen Colombo,stephen.colombo@company.com,IT,Access_Exception,Business requirement for development,11-06-2025,08-05-2026,241,Michael He,Active,Low,False
+EXC00150,David Huang,david.huang@company.com,Finance,MFA_Exemption,Business requirement for testing,03-03-2026,03-03-2027,252,Robert Schneider,Expiring_Soon,Low,True
+EXC00151,Neha Rossi,neha.rossi@company.com,IT,Data_Export_Exception,Business requirement for testing,08-09-2025,11-10-2026,81,Steven Petit,Expiring_Soon,Medium,False
+EXC00152,Riya Anderson,riya.anderson@company.com,Security,Password_Policy_Exception,Business requirement for compliance,22-02-2026,17-10-2026,321,Nisha Williams,Revoked,Medium,False
+EXC00153,Andrew Perez,andrew.perez@company.com,Security,Firewall_Rule_Exception,Business requirement for maintenance,11-04-2026,18-10-2026,73,Shruti Kelly,Expiring_Soon,Low,True
+EXC00154,Rohan Smith,rohan.smith@company.com,Sales,Encryption_Waiver,Business requirement for troubleshooting,25-08-2025,04-04-2026,344,Sophia Singh,Expired,Low,False
+EXC00155,Zainab Singh,zainab.singh@company.com,Finance,MFA_Exemption,Business requirement for troubleshooting,30-07-2025,17-01-2027,82,Andrew Perez,Pending_Review,Low,False
+EXC00156,Paul Robinson,paul.robinson@company.com,Finance,MFA_Exemption,Business requirement for troubleshooting,28-03-2026,04-11-2026,249,Michael Kelly,Active,Low,False
+EXC00157,David Miller,david.miller@company.com,Finance,Firewall_Rule_Exception,Business requirement for testing,08-11-2025,06-07-2026,68,Rajesh Romano,Revoked,High,False
+EXC00158,Jason Choi,jason.choi@company.com,Security,Firewall_Rule_Exception,Business requirement for maintenance,09-08-2025,24-03-2026,190,Steven Verma,Revoked,Low,False
+EXC00159,Riya Jones,riya.jones@company.com,Finance,Access_Exception,Business requirement for testing,16-07-2025,05-04-2026,351,Matthew Schmidt,Pending_Review,Medium,False
+EXC00160,Arjun Jackson,arjun.jackson@company.com,Sales,Access_Exception,Business requirement for troubleshooting,17-09-2025,10-01-2027,327,David Wang,Revoked,Low,False
+EXC00161,Aisha Jo,aisha.jo@company.com,IT,Access_Exception,Business requirement for testing,13-02-2026,26-11-2026,160,Michael Connor,Expired,Medium,False
+EXC00162,Michael White,michael.white@company.com,Finance,Access_Exception,Business requirement for troubleshooting,22-03-2026,08-12-2026,96,Jason Sharma,Expiring_Soon,Medium,False
+EXC00163,Donald Sullivan,donald.sullivan@company.com,Operations,Password_Policy_Exception,Business requirement for troubleshooting,15-09-2025,01-10-2026,254,Thomas Ramirez,Pending_Review,Medium,True
+EXC00164,Robert Patel,robert.patel@company.com,IT,Password_Policy_Exception,Business requirement for testing,07-11-2025,15-06-2026,155,Amara Li,Expiring_Soon,Medium,False
+EXC00165,Elena Park,elena.park@company.com,Sales,Firewall_Rule_Exception,Business requirement for development,08-01-2026,11-06-2026,272,Ronald Singh,Active,High,False
+EXC00166,Kevin Kumar,kevin.kumar@company.com,Security,Firewall_Rule_Exception,Business requirement for compliance,03-09-2025,28-06-2026,214,Amitabh Martin,Pending_Review,Low,False
+EXC00167,Daniel Martinez,daniel.martinez@company.com,Sales,Firewall_Rule_Exception,Business requirement for troubleshooting,24-02-2026,26-05-2026,118,Amara Durand,Active,Low,False
+EXC00168,Isha Choi,isha.choi@company.com,Sales,MFA_Exemption,Business requirement for testing,15-10-2025,13-05-2026,73,Zainab Guo,Expired,Low,False
+EXC00169,Vikram Sullivan,vikram.sullivan@company.com,IT,MFA_Exemption,Business requirement for testing,01-07-2025,06-04-2026,351,Edward Rao,Expiring_Soon,Low,False
+EXC00170,Jeffrey Hernandez,jeffrey.hernandez@company.com,Security,Access_Exception,Business requirement for development,20-09-2025,12-04-2026,29,Steven Petit,Pending_Review,Low,False
+EXC00171,Yuki Perez,yuki.perez@company.com,IT,MFA_Exemption,Business requirement for troubleshooting,08-11-2025,30-03-2026,262,Steven Clark,Pending_Review,High,False
+EXC00172,Rohan Pillai,rohan.pillai@company.com,Sales,Data_Export_Exception,Business requirement for maintenance,23-09-2025,09-02-2027,44,Jacob White,Expiring_Soon,High,False
+EXC00173,Rajesh Smith,rajesh.smith@company.com,Finance,Firewall_Rule_Exception,Business requirement for compliance,06-04-2026,17-07-2026,103,Raja Rodriguez,Expired,Medium,False
+EXC00174,Andrew Rossi,andrew.rossi@company.com,Security,Data_Export_Exception,Business requirement for compliance,27-03-2026,20-11-2026,287,Ryan Wang,Expiring_Soon,Low,False
+EXC00175,Zainab Sullivan,zainab.sullivan@company.com,Sales,Encryption_Waiver,Business requirement for development,27-10-2025,06-08-2026,272,Donald Das,Pending_Review,Low,False
+EXC00176,Diya Han,diya.han@company.com,Operations,Firewall_Rule_Exception,Business requirement for development,25-04-2025,19-11-2026,317,Deepika Lopez,Expired,Low,False
+EXC00177,Andrew Durand,andrew.durand@company.com,IT,Access_Exception,Business requirement for compliance,16-02-2026,20-08-2026,71,Pooja Hwang,Expired,Low,False
+EXC00178,Sophia Sullivan,sophia.sullivan@company.com,HR,MFA_Exemption,Business requirement for development,05-07-2025,17-01-2027,272,Joseph Pillai,Active,Low,False
+EXC00179,Rohan Gupta,rohan.gupta@company.com,Finance,Firewall_Rule_Exception,Business requirement for compliance,05-11-2025,08-03-2027,58,Shruti O'Brien,Expired,Low,False
+EXC00180,Zainab Lee,zainab.lee@company.com,Security,Encryption_Waiver,Business requirement for testing,18-03-2026,01-11-2026,187,Daniel Kelly,Active,Medium,True
+EXC00181,Pooja Perez,pooja.perez@company.com,Security,Firewall_Rule_Exception,Business requirement for testing,18-11-2025,15-08-2026,325,Richard Singh,Expired,Low,True
+EXC00182,Vikram Martin,vikram.martin@company.com,HR,Firewall_Rule_Exception,Business requirement for compliance,11-05-2025,10-05-2026,149,Mark Reilly,Pending_Review,Low,False
+EXC00183,Deepika Young,deepika.young@company.com,Security,Firewall_Rule_Exception,Business requirement for compliance,16-10-2025,07-02-2027,229,Nicholas Clark,Active,Medium,False
+EXC00184,Joshua Das,joshua.das@company.com,Sales,Firewall_Rule_Exception,Business requirement for testing,07-06-2025,21-11-2026,247,Thomas Anderson,Revoked,Low,False
+EXC00185,Richard Gupta,richard.gupta@company.com,IT,Password_Policy_Exception,Business requirement for compliance,09-06-2025,21-04-2026,138,Zainab Dubois,Expiring_Soon,Medium,True
+EXC00186,Amitabh Rossi,amitabh.rossi@company.com,Sales,Firewall_Rule_Exception,Business requirement for development,20-05-2025,08-06-2026,188,Rohan Chen,Expiring_Soon,High,False
+EXC00187,Michael Verma,michael.verma@company.com,Finance,Encryption_Waiver,Business requirement for testing,30-04-2025,22-08-2026,331,Jason Rao,Active,Low,True
+EXC00188,Thomas Thomas,thomas.thomas@company.com,HR,Password_Policy_Exception,Business requirement for compliance,05-04-2026,15-01-2027,315,Jeffrey Bianchi,Expired,Low,False
+EXC00189,Deepika Murphy,deepika.murphy@company.com,HR,MFA_Exemption,Business requirement for maintenance,11-12-2025,11-08-2026,91,Arjun Schulz,Expired,Low,False
+EXC00190,Leila Das,leila.das@company.com,Security,Password_Policy_Exception,Business requirement for compliance,17-03-2026,05-04-2026,206,Jason Meyer,Expired,Critical,False
+EXC00191,Karan Anderson,karan.anderson@company.com,HR,Access_Exception,Business requirement for development,02-10-2025,13-10-2026,35,Andrew Rodriguez,Revoked,Low,False
+EXC00192,William Williams,william.williams@company.com,Operations,Access_Exception,Business requirement for troubleshooting,25-06-2025,28-08-2026,168,Jeffrey Martin,Expired,High,False
+EXC00193,Akshay Schulz,akshay.schulz@company.com,Operations,Access_Exception,Business requirement for testing,27-02-2026,17-09-2026,363,Rohan Park,Pending_Review,High,True
+EXC00194,Andrew Thomas,andrew.thomas@company.com,IT,Data_Export_Exception,Business requirement for maintenance,11-03-2026,03-04-2026,58,Joshua Menon,Revoked,Medium,False
+EXC00195,Akshay Thompson,akshay.thompson@company.com,Finance,MFA_Exemption,Business requirement for development,05-10-2025,14-08-2026,355,Pooja Jo,Expiring_Soon,High,False
+EXC00196,Isha Patel,isha.patel@company.com,Operations,Firewall_Rule_Exception,Business requirement for testing,19-01-2026,24-03-2027,296,Nikhil Perez,Active,Medium,False
+EXC00197,Amitabh Guo,amitabh.guo@company.com,Sales,MFA_Exemption,Business requirement for troubleshooting,11-07-2025,01-05-2026,180,Shruti Huang,Expiring_Soon,High,False
+EXC00198,Deepika Choi,deepika.choi@company.com,Security,Access_Exception,Business requirement for testing,14-01-2026,27-03-2027,112,Richard Moore,Expired,Low,False
+EXC00199,Pooja Menon,pooja.menon@company.com,Security,Data_Export_Exception,Business requirement for development,13-11-2025,01-08-2026,251,Andrew Nair,Expired,Medium,True
+EXC00200,Pooja Lim,pooja.lim@company.com,HR,Data_Export_Exception,Business requirement for maintenance,10-03-2026,11-12-2026,350,Eric Jones,Pending_Review,Medium,False
+EXC00201,Ryan Jackson,ryan.jackson@company.com,HR,Data_Export_Exception,Business requirement for compliance,21-08-2025,13-10-2026,56,Anthony Liu,Pending_Review,Medium,False
+EXC00202,Nisha Han,nisha.han@company.com,Operations,Data_Export_Exception,Business requirement for maintenance,01-11-2025,04-05-2026,271,Jonathan Nair,Pending_Review,High,False
+EXC00203,Joshua Schneider,joshua.schneider@company.com,IT,Access_Exception,Business requirement for development,19-05-2025,26-08-2026,198,Rajesh Petit,Expired,Medium,True
+EXC00204,Amitabh Lee,amitabh.lee@company.com,HR,Firewall_Rule_Exception,Business requirement for compliance,27-05-2025,09-06-2026,337,Eric Rossi,Pending_Review,Medium,False
+EXC00205,Donald Schmidt,donald.schmidt@company.com,Finance,Password_Policy_Exception,Business requirement for troubleshooting,28-05-2025,19-04-2027,118,Nisha Pillai,Revoked,Critical,False
+EXC00206,Varun Huang,varun.huang@company.com,Finance,Encryption_Waiver,Business requirement for testing,09-12-2025,09-05-2026,306,Pooja Hoffmann,Expiring_Soon,Medium,False
+EXC00207,Jonathan Martin,jonathan.martin@company.com,Sales,Password_Policy_Exception,Business requirement for maintenance,30-03-2026,04-07-2026,271,Charles Rao,Expired,Medium,False
+EXC00208,Ryan Rodriguez,ryan.rodriguez@company.com,Security,Encryption_Waiver,Business requirement for maintenance,15-04-2026,19-02-2027,240,Priya Fischer,Expiring_Soon,High,False
+EXC00209,Sophia Menon,sophia.menon@company.com,HR,Password_Policy_Exception,Business requirement for development,16-01-2026,10-03-2027,214,Neha Gonzalez,Expiring_Soon,Medium,False
+EXC00210,Sanjana Das,sanjana.das@company.com,HR,Access_Exception,Business requirement for compliance,10-09-2025,19-09-2026,340,Ryan Nair,Active,Low,False
+EXC00211,Akshay Jang,akshay.jang@company.com,Security,Data_Export_Exception,Business requirement for compliance,17-08-2025,23-07-2026,189,Rohan Johnson,Expiring_Soon,Medium,False
+EXC00212,Kevin Liu,kevin.liu@company.com,Finance,MFA_Exemption,Business requirement for development,23-02-2026,03-04-2027,118,William Martin,Revoked,Low,False
+EXC00213,Richard Moore,richard.moore@company.com,Security,Data_Export_Exception,Business requirement for compliance,06-01-2026,30-06-2026,209,Kenneth Kelly,Expired,Low,False
+EXC00214,Isha Quinn,isha.quinn@company.com,Finance,MFA_Exemption,Business requirement for development,27-06-2025,03-07-2026,191,Nadia Bhat,Expiring_Soon,High,True
+EXC00215,Akshay Jackson,akshay.jackson@company.com,Finance,Password_Policy_Exception,Business requirement for development,19-05-2025,04-07-2026,313,Deepika Nair,Revoked,High,True
+EXC00216,Isha Lim,isha.lim@company.com,HR,Firewall_Rule_Exception,Business requirement for maintenance,08-06-2025,01-02-2027,69,Daniel Jang,Revoked,Medium,True
+EXC00217,Jonathan Durand,jonathan.durand@company.com,Operations,MFA_Exemption,Business requirement for compliance,19-05-2025,22-09-2026,30,Vikram Harris,Active,Medium,True
+EXC00218,Elena Iyer,elena.iyer@company.com,Security,Encryption_Waiver,Business requirement for development,14-04-2026,04-11-2026,53,Harsh Quinn,Active,Low,False
+EXC00219,Amitabh Burke,amitabh.burke@company.com,HR,Access_Exception,Business requirement for testing,17-03-2026,08-11-2026,303,Anjali Martinez,Revoked,Medium,False
+EXC00220,Michael Martinez,michael.martinez@company.com,IT,Access_Exception,Business requirement for maintenance,07-03-2026,18-10-2026,186,Xiulan Fischer,Pending_Review,Low,False
+EXC00221,Meera Rao,meera.rao@company.com,HR,Password_Policy_Exception,Business requirement for compliance,20-02-2026,27-03-2027,319,Daniel Davis,Pending_Review,Critical,False
+EXC00222,Zainab Clark,zainab.clark@company.com,Finance,Encryption_Waiver,Business requirement for compliance,24-02-2026,10-02-2027,160,Maria Harris,Revoked,Medium,True
+EXC00223,Xiulan Gupta,xiulan.gupta@company.com,Operations,Data_Export_Exception,Business requirement for testing,22-06-2025,24-06-2026,350,Pooja Clark,Expired,Low,False
+EXC00224,Thomas Patel,thomas.patel@company.com,IT,MFA_Exemption,Business requirement for compliance,08-03-2026,28-10-2026,208,David Li,Expiring_Soon,Medium,False
+EXC00225,Aditya Garcia,aditya.garcia@company.com,IT,Firewall_Rule_Exception,Business requirement for development,26-06-2025,02-08-2026,60,Ryan Han,Revoked,Medium,False
+EXC00226,Harsh Robinson,harsh.robinson@company.com,IT,Data_Export_Exception,Business requirement for testing,22-12-2025,29-05-2026,219,Riya Jang,Pending_Review,High,False
+EXC00227,Daniel Verma,daniel.verma@company.com,Finance,Access_Exception,Business requirement for troubleshooting,24-03-2026,21-05-2026,16,Donald Young,Expired,Low,False
+EXC00228,Andrew Schulz,andrew.schulz@company.com,IT,Data_Export_Exception,Business requirement for troubleshooting,26-05-2025,22-10-2026,78,Ryan Huang,Expiring_Soon,Medium,True
+EXC00229,Nicholas Colombo,nicholas.colombo@company.com,Operations,Firewall_Rule_Exception,Business requirement for maintenance,18-09-2025,18-07-2026,118,Robert Wagner,Expiring_Soon,Medium,False
+EXC00230,David Hoffmann,david.hoffmann@company.com,HR,Encryption_Waiver,Business requirement for troubleshooting,27-08-2025,16-06-2026,304,Nikhil Lee,Expiring_Soon,High,False
+EXC00231,Amitabh Harris,amitabh.harris@company.com,Sales,Data_Export_Exception,Business requirement for development,08-09-2025,27-06-2026,177,Donald Weber,Expiring_Soon,Medium,False
+EXC00232,Nadia Ferrari,nadia.ferrari@company.com,HR,MFA_Exemption,Business requirement for compliance,13-04-2026,01-03-2027,352,Paul Schulz,Expired,Low,False
+EXC00233,Akshay Menon,akshay.menon@company.com,HR,Access_Exception,Business requirement for development,26-01-2026,03-06-2026,45,Eric Murphy,Expired,Low,False
+EXC00234,Edward Perez,edward.perez@company.com,Finance,Password_Policy_Exception,Business requirement for troubleshooting,01-09-2025,06-09-2026,254,Fatima Das,Expired,Low,False
+EXC00235,Priya Wang,priya.wang@company.com,Operations,Encryption_Waiver,Business requirement for troubleshooting,31-03-2026,04-11-2026,319,Amitabh Martinez,Pending_Review,Medium,False
+EXC00236,Jonathan Davis,jonathan.davis@company.com,Finance,Data_Export_Exception,Business requirement for testing,06-07-2025,14-03-2027,89,Sanjana Huang,Expired,Low,False
+EXC00237,Larry Rizzo,larry.rizzo@company.com,HR,Password_Policy_Exception,Business requirement for troubleshooting,10-04-2026,31-03-2027,297,David Pillai,Active,High,False
+EXC00238,Stephen Petit,stephen.petit@company.com,Security,Access_Exception,Business requirement for compliance,08-04-2026,05-07-2026,152,Eric Garcia,Expired,Low,False
+EXC00239,Diya Robinson,diya.robinson@company.com,Finance,Firewall_Rule_Exception,Business requirement for troubleshooting,02-10-2025,13-07-2026,133,Nadia Lim,Expired,Low,False
+EXC00240,Larry Rao,larry.rao@company.com,Security,Access_Exception,Business requirement for development,18-03-2026,25-11-2026,295,Matthew Han,Revoked,Low,False
+EXC00241,Brian Sun,brian.sun@company.com,IT,Data_Export_Exception,Business requirement for compliance,13-04-2026,23-05-2026,8,Thomas Bernard,Expiring_Soon,Medium,False
+EXC00242,James Schmidt,james.schmidt@company.com,Security,Access_Exception,Business requirement for testing,12-04-2026,13-06-2026,111,James Jackson,Pending_Review,High,False
+EXC00243,Riya Lim,riya.lim@company.com,Finance,MFA_Exemption,Business requirement for troubleshooting,28-01-2026,22-06-2026,173,Arjun Williams,Expiring_Soon,Medium,False
+EXC00244,Riya Pillai,riya.pillai@company.com,HR,Data_Export_Exception,Business requirement for maintenance,02-10-2025,09-04-2026,322,Nadia Rizzo,Pending_Review,Low,False
+EXC00245,Shruti Ghosh,shruti.ghosh@company.com,Operations,Access_Exception,Business requirement for compliance,16-11-2025,06-07-2026,347,David Lee,Expired,Low,False
+EXC00246,Robert Xu,robert.xu@company.com,IT,Data_Export_Exception,Business requirement for troubleshooting,19-04-2026,25-10-2026,246,Fatima Weber,Active,Low,True
+EXC00247,Stephen Jo,stephen.jo@company.com,Operations,Access_Exception,Business requirement for development,09-05-2025,03-04-2027,174,Ronald Dubois,Expired,High,False
+EXC00248,Jonathan Martin,jonathan.martin@company.com,Finance,Data_Export_Exception,Business requirement for testing,23-08-2025,10-08-2026,186,Nadia Gupta,Expired,Medium,True
+EXC00249,Meera Martin,meera.martin@company.com,IT,Firewall_Rule_Exception,Business requirement for compliance,26-05-2025,30-03-2027,308,Joseph Moore,Active,Low,True
+EXC00250,Shruti Kang,shruti.kang@company.com,HR,MFA_Exemption,Business requirement for troubleshooting,15-03-2026,24-12-2026,319,Paul Hernandez,Active,Medium,True
+EXC00251,Amara Jo,amara.jo@company.com,Operations,Data_Export_Exception,Business requirement for testing,03-09-2025,03-12-2026,255,Donald Perez,Expiring_Soon,High,False
+EXC00252,Amara Menon,amara.menon@company.com,HR,Encryption_Waiver,Business requirement for testing,12-02-2026,29-06-2026,259,Christopher Perez,Expired,Low,False
+EXC00253,Brian Durand,brian.durand@company.com,HR,Firewall_Rule_Exception,Business requirement for maintenance,22-04-2025,06-05-2026,11,Mark Meyer,Active,High,False
+EXC00254,Brian Smith,brian.smith@company.com,Operations,MFA_Exemption,Business requirement for development,13-02-2026,27-11-2026,324,Daniel Durand,Expiring_Soon,Low,False
+EXC00255,Ryan Wang,ryan.wang@company.com,Operations,Data_Export_Exception,Business requirement for maintenance,31-10-2025,27-03-2027,96,Isha He,Expired,Low,False
+EXC00256,Ryan Ferrari,ryan.ferrari@company.com,Operations,Data_Export_Exception,Business requirement for troubleshooting,14-02-2026,11-09-2026,268,David Schulz,Expired,Low,True
+EXC00257,Shruti Wilson,shruti.wilson@company.com,HR,MFA_Exemption,Business requirement for troubleshooting,16-10-2025,12-03-2027,119,Jeffrey Moore,Revoked,Medium,True
+EXC00258,Donald Sanchez,donald.sanchez@company.com,HR,Password_Policy_Exception,Business requirement for maintenance,03-02-2026,31-10-2026,69,Priya Li,Pending_Review,Medium,False
+EXC00259,Matthew Verma,matthew.verma@company.com,Operations,Data_Export_Exception,Business requirement for development,18-11-2025,24-10-2026,203,Meera Pillai,Expiring_Soon,Critical,False
+EXC00260,Mark Li,mark.li@company.com,Security,MFA_Exemption,Business requirement for compliance,31-07-2025,24-04-2026,121,Rajesh O'Brien,Expired,High,False
+EXC00261,Eric White,eric.white@company.com,Operations,Data_Export_Exception,Business requirement for compliance,02-07-2025,07-08-2026,36,Yuki Lee,Pending_Review,Medium,False
+EXC00262,Sanjana Menon,sanjana.menon@company.com,IT,Data_Export_Exception,Business requirement for troubleshooting,17-12-2025,23-05-2026,99,Xiulan Clark,Revoked,Low,True
+EXC00263,Donald Liu,donald.liu@company.com,Finance,Password_Policy_Exception,Business requirement for maintenance,23-01-2026,20-01-2027,56,Ronald Durand,Expiring_Soon,Medium,False
+EXC00264,Rohan Reddy,rohan.reddy@company.com,IT,Encryption_Waiver,Business requirement for troubleshooting,16-09-2025,09-05-2026,27,Karan Anderson,Revoked,Medium,True
+EXC00265,Donald Das,donald.das@company.com,IT,Data_Export_Exception,Business requirement for development,21-04-2025,29-07-2026,162,Ronald Petit,Expiring_Soon,Low,False
+EXC00266,Jonathan Martin,jonathan.martin@company.com,Operations,Password_Policy_Exception,Business requirement for development,15-09-2025,05-06-2026,205,Anjali Petit,Pending_Review,Medium,True
+EXC00267,David Huang,david.huang@company.com,HR,Data_Export_Exception,Business requirement for compliance,28-02-2026,16-05-2026,207,Nikhil Thomas,Active,Low,False
+EXC00268,Deepika Rossi,deepika.rossi@company.com,Finance,Data_Export_Exception,Business requirement for compliance,28-06-2025,24-08-2026,272,Mark Huang,Revoked,Medium,False
+EXC00269,Yuki Kumar,yuki.kumar@company.com,Security,Data_Export_Exception,Business requirement for development,25-06-2025,12-11-2026,324,Donald Gonzalez,Expired,Low,False
+EXC00270,Deepika Davis,deepika.davis@company.com,HR,Firewall_Rule_Exception,Business requirement for compliance,08-08-2025,09-07-2026,175,Joshua Bhat,Active,Low,False
+EXC00271,Riya Lim,riya.lim@company.com,Operations,Firewall_Rule_Exception,Business requirement for compliance,17-11-2025,20-07-2026,119,Jason Lee,Expiring_Soon,High,False
+EXC00272,Shruti Fischer,shruti.fischer@company.com,Operations,Data_Export_Exception,Business requirement for maintenance,31-10-2025,01-08-2026,253,Brian Reilly,Expired,Low,False
+EXC00273,Shruti Pillai,shruti.pillai@company.com,Finance,MFA_Exemption,Business requirement for development,16-11-2025,18-09-2026,336,Leila Sun,Pending_Review,Medium,True
+EXC00274,Leila Kelly,leila.kelly@company.com,Sales,MFA_Exemption,Business requirement for compliance,04-06-2025,09-02-2027,179,Edward Huang,Revoked,Low,False
+EXC00275,Yuki Becker,yuki.becker@company.com,Finance,Password_Policy_Exception,Business requirement for compliance,24-12-2025,28-03-2027,291,Elena Chen,Active,Medium,False
+EXC00276,Karan Wagner,karan.wagner@company.com,Sales,Access_Exception,Business requirement for development,07-08-2025,20-04-2026,185,Amara Bianchi,Pending_Review,Low,False
+EXC00277,William Singh,william.singh@company.com,IT,Access_Exception,Business requirement for maintenance,07-11-2025,23-08-2026,145,Sophia Martin,Expiring_Soon,Medium,False
+EXC00278,Pooja Choi,pooja.choi@company.com,Operations,MFA_Exemption,Business requirement for development,06-06-2025,29-01-2027,41,Kevin Schmidt,Revoked,Medium,False
+EXC00279,David Wilson,david.wilson@company.com,HR,Access_Exception,Business requirement for development,12-08-2025,11-01-2027,91,Paul Schneider,Pending_Review,High,False
+EXC00280,Rohan Huang,rohan.huang@company.com,IT,Data_Export_Exception,Business requirement for compliance,14-02-2026,09-02-2027,353,Charles Martin,Active,Medium,False
+EXC00281,Charles Nair,charles.nair@company.com,Finance,Access_Exception,Business requirement for development,29-12-2025,11-02-2027,156,Shruti Schneider,Active,Low,True
+EXC00282,Thomas Reilly,thomas.reilly@company.com,Security,Access_Exception,Business requirement for development,31-07-2025,25-08-2026,201,Michael Young,Active,Low,False
+EXC00283,Vikram Schmidt,vikram.schmidt@company.com,IT,Firewall_Rule_Exception,Business requirement for development,16-01-2026,01-11-2026,183,Deepika Gupta,Active,Medium,False
+EXC00284,Anthony Jang,anthony.jang@company.com,HR,Password_Policy_Exception,Business requirement for compliance,01-02-2026,14-09-2026,287,Amara Reddy,Revoked,High,False
+EXC00285,Riya Ghosh,riya.ghosh@company.com,Sales,Data_Export_Exception,Business requirement for troubleshooting,03-07-2025,05-04-2027,57,Pooja Anderson,Expiring_Soon,Low,False
+EXC00286,Jonathan Harris,jonathan.harris@company.com,Sales,Data_Export_Exception,Business requirement for development,14-08-2025,16-02-2027,150,Richard Garcia,Active,Low,True
+EXC00287,Akshay Yang,akshay.yang@company.com,Sales,Firewall_Rule_Exception,Business requirement for troubleshooting,30-06-2025,31-03-2027,149,Thomas Durand,Expired,Low,True
+EXC00288,Amitabh Burke,amitabh.burke@company.com,IT,MFA_Exemption,Business requirement for maintenance,24-10-2025,27-03-2026,356,Donald Jang,Expired,High,True
+EXC00289,Paul Hernandez,paul.hernandez@company.com,Sales,Password_Policy_Exception,Business requirement for testing,30-08-2025,05-02-2027,39,Amitabh Lee,Expiring_Soon,Medium,False
+EXC00290,Vikram Petit,vikram.petit@company.com,HR,Encryption_Waiver,Business requirement for development,09-02-2026,04-05-2026,41,Nadia Liu,Pending_Review,Low,False
+EXC00291,Anthony Becker,anthony.becker@company.com,IT,MFA_Exemption,Business requirement for development,08-09-2025,20-05-2026,70,Christopher Reddy,Active,Low,False
+EXC00292,Karan Johnson,karan.johnson@company.com,Security,Password_Policy_Exception,Business requirement for testing,18-11-2025,18-08-2026,269,Sanjana Park,Revoked,Medium,False
+EXC00293,Stephen Young,stephen.young@company.com,Sales,Encryption_Waiver,Business requirement for maintenance,16-01-2026,09-04-2026,184,Deepika Sharma,Active,Low,False
+EXC00294,Pooja Patel,pooja.patel@company.com,IT,Encryption_Waiver,Business requirement for maintenance,30-11-2025,24-08-2026,146,Elena Sharma,Expired,High,True
+EXC00295,Raja Clark,raja.clark@company.com,Security,Password_Policy_Exception,Business requirement for testing,04-06-2025,31-12-2026,321,Ronald Martinez,Pending_Review,Medium,False
+EXC00296,Thomas Harris,thomas.harris@company.com,IT,Encryption_Waiver,Business requirement for development,15-07-2025,30-03-2026,123,George Pillai,Active,Medium,False
+EXC00297,Meera Lee,meera.lee@company.com,Finance,MFA_Exemption,Business requirement for troubleshooting,29-01-2026,28-05-2026,320,George Sanchez,Revoked,Medium,True
+EXC00298,Isha Lim,isha.lim@company.com,IT,Access_Exception,Business requirement for maintenance,09-05-2025,07-07-2026,268,Edward Muller,Pending_Review,High,False
+EXC00299,Varun Liu,varun.liu@company.com,IT,Data_Export_Exception,Business requirement for maintenance,17-07-2025,04-08-2026,190,Andrew Williams,Expired,High,False
+EXC00300,James Clark,james.clark@company.com,IT,Password_Policy_Exception,Business requirement for troubleshooting,23-11-2025,22-12-2026,10,Charles Choi,Expiring_Soon,Low,True
+EXC00301,Joseph Sharma,joseph.sharma@company.com,HR,Firewall_Rule_Exception,Business requirement for compliance,11-12-2025,27-06-2026,172,Zainab Jackson,Active,Medium,True
+EXC00302,Pooja Yang,pooja.yang@company.com,Operations,Access_Exception,Business requirement for development,26-04-2025,31-08-2026,69,Anthony Hoffmann,Revoked,Low,False
+EXC00303,Aditya Weber,aditya.weber@company.com,Sales,MFA_Exemption,Business requirement for testing,08-01-2026,24-12-2026,270,Deepika Sun,Revoked,Low,False
+EXC00304,Vikram Jo,vikram.jo@company.com,Security,Data_Export_Exception,Business requirement for maintenance,11-05-2025,08-06-2026,345,Andrew Rossi,Active,Medium,False
+EXC00305,Rohan Durand,rohan.durand@company.com,Security,Data_Export_Exception,Business requirement for testing,09-12-2025,21-09-2026,46,Shruti Young,Expired,Medium,False
+EXC00306,Elena Guo,elena.guo@company.com,Operations,Data_Export_Exception,Business requirement for compliance,15-05-2025,17-11-2026,334,Nadia Choi,Expired,Medium,False
+EXC00307,Harsh Smith,harsh.smith@company.com,Operations,Firewall_Rule_Exception,Business requirement for maintenance,06-12-2025,12-08-2026,360,Donald Lim,Pending_Review,Low,True
+EXC00308,Ronald Nair,ronald.nair@company.com,Finance,Data_Export_Exception,Business requirement for development,06-02-2026,22-04-2026,282,Aisha Reddy,Expiring_Soon,Low,True
+EXC00309,David Yang,david.yang@company.com,HR,Password_Policy_Exception,Business requirement for maintenance,19-04-2026,04-06-2026,356,Arjun Sun,Expired,Low,False
+EXC00310,Akshay Miller,akshay.miller@company.com,IT,Firewall_Rule_Exception,Business requirement for troubleshooting,24-02-2026,27-05-2026,83,Daniel Verma,Expiring_Soon,High,False
+EXC00311,Joseph Mishra,joseph.mishra@company.com,Operations,Password_Policy_Exception,Business requirement for maintenance,23-06-2025,14-08-2026,302,Arjun Reddy,Expiring_Soon,Medium,True
+EXC00312,Leila Sanchez,leila.sanchez@company.com,Security,Firewall_Rule_Exception,Business requirement for troubleshooting,13-12-2025,14-04-2027,94,Michael Guo,Pending_Review,Low,False
+EXC00313,Nicholas Kelly,nicholas.kelly@company.com,Security,Data_Export_Exception,Business requirement for troubleshooting,07-10-2025,04-02-2027,359,James Xu,Revoked,High,False
+EXC00314,Meera Kelly,meera.kelly@company.com,Security,Firewall_Rule_Exception,Business requirement for development,24-11-2025,29-09-2026,335,Aisha Wilson,Pending_Review,Critical,True
+EXC00315,Xiulan Jo,xiulan.jo@company.com,IT,MFA_Exemption,Business requirement for compliance,22-09-2025,12-11-2026,160,Christopher O'Brien,Active,Critical,True
+EXC00316,Deepika Jang,deepika.jang@company.com,Sales,MFA_Exemption,Business requirement for development,15-10-2025,20-06-2026,220,Kenneth Huang,Revoked,Low,False
+EXC00317,Anthony Jo,anthony.jo@company.com,Finance,Access_Exception,Business requirement for troubleshooting,10-07-2025,28-09-2026,154,Nisha Gonzalez,Revoked,Medium,False
+EXC00318,James Thomas,james.thomas@company.com,IT,MFA_Exemption,Business requirement for compliance,30-11-2025,01-05-2026,248,Arjun Jang,Active,Low,True
+EXC00319,Andrew Muller,andrew.muller@company.com,Security,Data_Export_Exception,Business requirement for troubleshooting,31-03-2026,19-10-2026,210,George Burke,Expired,Low,False
+EXC00320,Anthony Gonzalez,anthony.gonzalez@company.com,Finance,Data_Export_Exception,Business requirement for testing,27-11-2025,02-05-2026,182,Xiulan Jackson,Pending_Review,High,False
+EXC00321,Donald Johnson,donald.johnson@company.com,Operations,Firewall_Rule_Exception,Business requirement for maintenance,18-11-2025,17-04-2026,29,Jason Reddy,Pending_Review,Low,False
+EXC00322,Nadia Singh,nadia.singh@company.com,Operations,Data_Export_Exception,Business requirement for maintenance,17-06-2025,03-04-2026,203,Raja Jang,Expired,Low,False
+EXC00323,Harsh Quinn,harsh.quinn@company.com,IT,Firewall_Rule_Exception,Business requirement for maintenance,25-10-2025,06-11-2026,304,George Brown,Pending_Review,Medium,True
+EXC00324,Edward Sun,edward.sun@company.com,Sales,Data_Export_Exception,Business requirement for troubleshooting,13-06-2025,29-01-2027,342,Kenneth Thomas,Pending_Review,Low,True
+EXC00325,Anjali Becker,anjali.becker@company.com,Sales,Password_Policy_Exception,Business requirement for development,22-12-2025,02-03-2027,322,Leila White,Expired,Low,False
+EXC00326,David O'Brien,david.o'brien@company.com,Sales,Firewall_Rule_Exception,Business requirement for testing,22-12-2025,28-01-2027,132,Christopher Rossi,Expiring_Soon,Low,False
+EXC00327,Anthony Clark,anthony.clark@company.com,IT,Encryption_Waiver,Business requirement for maintenance,24-01-2026,13-04-2026,106,Joshua Brown,Expired,Medium,False
+EXC00328,Jason Smith,jason.smith@company.com,HR,Encryption_Waiver,Business requirement for testing,20-02-2026,10-06-2026,133,Jeffrey Han,Expiring_Soon,High,True
+EXC00329,Jonathan Quinn,jonathan.quinn@company.com,Security,Encryption_Waiver,Business requirement for troubleshooting,14-11-2025,08-11-2026,265,Rohan Das,Pending_Review,Medium,False
+EXC00330,Fatima Ramirez,fatima.ramirez@company.com,Finance,Encryption_Waiver,Business requirement for development,29-01-2026,31-08-2026,212,Akshay Miller,Expiring_Soon,Low,False
+EXC00331,Yuki Perez,yuki.perez@company.com,Finance,Encryption_Waiver,Business requirement for compliance,06-03-2026,09-04-2027,108,Diya Ramirez,Expired,Low,False
+EXC00332,Yuki Connor,yuki.connor@company.com,IT,Data_Export_Exception,Business requirement for compliance,11-07-2025,29-08-2026,286,Riya Durand,Expired,Medium,False
+EXC00333,Michael Jones,michael.jones@company.com,Sales,MFA_Exemption,Business requirement for development,26-01-2026,07-10-2026,42,Karan He,Pending_Review,Low,True
+EXC00334,Michael Anderson,michael.anderson@company.com,Security,Encryption_Waiver,Business requirement for maintenance,07-02-2026,16-01-2027,39,Sanjana Anderson,Active,Low,False
+EXC00335,Aisha Sun,aisha.sun@company.com,Sales,Firewall_Rule_Exception,Business requirement for maintenance,08-11-2025,30-07-2026,278,Thomas Miller,Pending_Review,Low,False
+EXC00336,Andrew Gupta,andrew.gupta@company.com,IT,Data_Export_Exception,Business requirement for testing,17-01-2026,18-02-2027,158,Isha Martinez,Expired,Low,False
+EXC00337,Kenneth White,kenneth.white@company.com,Sales,Firewall_Rule_Exception,Business requirement for compliance,17-12-2025,28-08-2026,224,Leila Schmidt,Expired,Critical,False
+EXC00338,Rohan Robinson,rohan.robinson@company.com,Security,Data_Export_Exception,Business requirement for troubleshooting,10-06-2025,18-05-2026,308,Amitabh Liu,Pending_Review,Critical,False
+EXC00339,Ryan Xu,ryan.xu@company.com,IT,Firewall_Rule_Exception,Business requirement for compliance,08-07-2025,04-03-2027,333,Richard Sullivan,Expired,Low,False
+EXC00340,Nadia Thompson,nadia.thompson@company.com,Finance,Firewall_Rule_Exception,Business requirement for maintenance,14-12-2025,09-02-2027,293,Edward Verma,Expired,Medium,False
+EXC00341,Daniel Wang,daniel.wang@company.com,Operations,Password_Policy_Exception,Business requirement for compliance,14-12-2025,25-01-2027,47,Isha Sullivan,Revoked,Medium,True
+EXC00342,Nikhil Fischer,nikhil.fischer@company.com,Security,Access_Exception,Business requirement for compliance,28-04-2025,19-09-2026,60,Deepika Rao,Expired,High,True
+EXC00343,Andrew Wang,andrew.wang@company.com,Sales,MFA_Exemption,Business requirement for troubleshooting,11-11-2025,31-10-2026,221,Edward Hernandez,Active,Low,False
+EXC00344,Deepika Lee,deepika.lee@company.com,Sales,Access_Exception,Business requirement for development,02-03-2026,01-02-2027,152,Steven Menon,Revoked,Low,True
+EXC00345,Matthew Harris,matthew.harris@company.com,Security,Access_Exception,Business requirement for maintenance,24-08-2025,22-11-2026,300,David Martin,Active,Low,False
+EXC00346,Rajesh Meyer,rajesh.meyer@company.com,HR,MFA_Exemption,Business requirement for troubleshooting,16-08-2025,15-06-2026,314,Amara Sun,Expiring_Soon,Low,True
+EXC00347,Leila Park,leila.park@company.com,Finance,Encryption_Waiver,Business requirement for maintenance,30-09-2025,30-04-2026,36,Nisha Rao,Pending_Review,Low,False
+EXC00348,Nicholas Lim,nicholas.lim@company.com,Finance,Firewall_Rule_Exception,Business requirement for compliance,23-04-2025,12-03-2027,152,Priya Kang,Revoked,Low,False
+EXC00349,Raja Hernandez,raja.hernandez@company.com,HR,MFA_Exemption,Business requirement for maintenance,13-11-2025,09-05-2026,242,Nadia Hoffmann,Expiring_Soon,Low,False
+EXC00350,Sofia Pillai,sofia.pillai@company.com,Security,Firewall_Rule_Exception,Business requirement for compliance,21-01-2026,15-11-2026,72,Rajesh Liu,Expired,Low,True
+EXC00351,Aisha Williams,aisha.williams@company.com,Operations,MFA_Exemption,Business requirement for troubleshooting,24-03-2026,13-10-2026,195,Ronald Schneider,Active,Low,False
+EXC00352,Harsh Clark,harsh.clark@company.com,Sales,Data_Export_Exception,Business requirement for maintenance,01-08-2025,11-09-2026,178,Sophia Weber,Active,Low,False
+EXC00353,Eric Clark,eric.clark@company.com,Finance,Encryption_Waiver,Business requirement for troubleshooting,12-05-2025,31-03-2026,264,David Johnson,Revoked,High,False
+EXC00354,Rajesh Anderson,rajesh.anderson@company.com,Finance,Encryption_Waiver,Business requirement for troubleshooting,16-09-2025,21-07-2026,357,Thomas Burke,Expired,Medium,True
+EXC00355,Steven Martinez,steven.martinez@company.com,IT,Data_Export_Exception,Business requirement for compliance,02-08-2025,05-07-2026,263,Robert Gupta,Expiring_Soon,Medium,False
+EXC00356,Shruti Schmidt,shruti.schmidt@company.com,Finance,Data_Export_Exception,Business requirement for development,09-04-2026,28-08-2026,54,Michael White,Revoked,Medium,False
+EXC00357,Xiulan Moore,xiulan.moore@company.com,HR,Encryption_Waiver,Business requirement for maintenance,15-06-2025,15-04-2027,354,Jeffrey Brown,Expired,Critical,False
+EXC00358,Edward Schulz,edward.schulz@company.com,Operations,Data_Export_Exception,Business requirement for development,02-04-2026,16-05-2026,326,Charles O'Brien,Pending_Review,Medium,False
+EXC00359,Paul Ferrari,paul.ferrari@company.com,Operations,Firewall_Rule_Exception,Business requirement for development,14-11-2025,04-11-2026,174,Karan Wilson,Revoked,Low,True
+EXC00360,Kenneth Dubois,kenneth.dubois@company.com,Sales,Data_Export_Exception,Business requirement for troubleshooting,01-01-2026,25-04-2026,283,Michael Ramirez,Pending_Review,Low,False
+EXC00361,Maria Martinez,maria.martinez@company.com,HR,Encryption_Waiver,Business requirement for compliance,11-06-2025,10-07-2026,303,Neha Bernard,Expired,High,True
+EXC00362,Raja Verma,raja.verma@company.com,Finance,Access_Exception,Business requirement for compliance,28-05-2025,12-09-2026,186,Gary Chen,Active,Medium,False
+EXC00363,Akshay Lee,akshay.lee@company.com,HR,Password_Policy_Exception,Business requirement for testing,22-05-2025,09-01-2027,235,Varun Wilson,Revoked,Low,True
+EXC00364,Amitabh Quinn,amitabh.quinn@company.com,HR,Firewall_Rule_Exception,Business requirement for development,14-12-2025,19-08-2026,58,Neha Verma,Active,Medium,False
+EXC00365,Aisha Martinez,aisha.martinez@company.com,Sales,MFA_Exemption,Business requirement for compliance,11-08-2025,30-01-2027,363,Isha Durand,Revoked,Medium,True
+EXC00366,Richard Miller,richard.miller@company.com,Operations,MFA_Exemption,Business requirement for testing,10-09-2025,11-06-2026,252,George Schmidt,Pending_Review,High,True
+EXC00367,Rajesh Martinez,rajesh.martinez@company.com,Sales,MFA_Exemption,Business requirement for testing,22-05-2025,03-03-2027,354,Jason White,Expiring_Soon,Low,False
+EXC00368,Joshua Clark,joshua.clark@company.com,Operations,Encryption_Waiver,Business requirement for maintenance,22-10-2025,14-12-2026,362,Riya Meyer,Expired,Low,False
+EXC00369,Riya Kim,riya.kim@company.com,Sales,Data_Export_Exception,Business requirement for development,29-03-2026,29-03-2026,131,Maria Perez,Revoked,Medium,True
+EXC00370,Aisha Russo,aisha.russo@company.com,Finance,Firewall_Rule_Exception,Business requirement for troubleshooting,18-02-2026,16-04-2027,178,Isha Rodriguez,Expired,Medium,False
+EXC00371,Xiulan Thomas,xiulan.thomas@company.com,Security,Password_Policy_Exception,Business requirement for testing,23-08-2025,30-06-2026,343,Gary Li,Revoked,Low,True
+EXC00372,Priya Harris,priya.harris@company.com,Finance,MFA_Exemption,Business requirement for troubleshooting,20-08-2025,11-02-2027,99,Mark Romano,Expired,Medium,True
+EXC00373,Maria Taylor,maria.taylor@company.com,IT,Data_Export_Exception,Business requirement for maintenance,08-07-2025,04-05-2026,307,Anthony Menon,Pending_Review,Low,False
+EXC00374,Maria He,maria.he@company.com,Sales,Encryption_Waiver,Business requirement for testing,18-01-2026,03-06-2026,313,Edward Esposito,Pending_Review,High,False
+EXC00375,Timothy Kang,timothy.kang@company.com,Operations,Password_Policy_Exception,Business requirement for compliance,20-06-2025,03-06-2026,18,Joseph Jones,Expired,Medium,False
+EXC00376,Brian Esposito,brian.esposito@company.com,Finance,Firewall_Rule_Exception,Business requirement for troubleshooting,02-07-2025,06-05-2026,221,Larry Sun,Expired,Low,True
+EXC00377,Nisha Colombo,nisha.colombo@company.com,Finance,Password_Policy_Exception,Business requirement for development,30-03-2026,29-07-2026,186,Harsh Singh,Revoked,Low,False
+EXC00378,Diya Das,diya.das@company.com,Operations,Data_Export_Exception,Business requirement for testing,08-03-2026,02-12-2026,109,Riya Young,Expiring_Soon,Low,False
+EXC00379,Anjali Jo,anjali.jo@company.com,HR,Encryption_Waiver,Business requirement for maintenance,02-02-2026,28-02-2027,127,Jason Lewis,Active,High,False
+EXC00380,Raja Bernard,raja.bernard@company.com,IT,Data_Export_Exception,Business requirement for development,08-09-2025,28-04-2026,15,Pooja Young,Pending_Review,Low,False
+EXC00381,Raja Bernard,raja.bernard@company.com,HR,Password_Policy_Exception,Business requirement for maintenance,08-12-2025,08-03-2027,64,Jonathan Mishra,Expired,Low,False
+EXC00382,Amitabh Sharma,amitabh.sharma@company.com,Security,Encryption_Waiver,Business requirement for development,31-10-2025,26-07-2026,159,Rohan Lewis,Active,High,False
+EXC00383,Xiulan Huang,xiulan.huang@company.com,IT,Password_Policy_Exception,Business requirement for troubleshooting,16-07-2025,24-02-2027,213,Aisha Dubois,Active,Low,False
+EXC00384,Priya Russo,priya.russo@company.com,HR,Encryption_Waiver,Business requirement for development,25-12-2025,12-04-2026,26,Aisha Harris,Active,High,False
+EXC00385,Sophia Park,sophia.park@company.com,Finance,Firewall_Rule_Exception,Business requirement for troubleshooting,02-07-2025,17-02-2027,191,Harsh Taylor,Expiring_Soon,Low,False
+EXC00386,Andrew Weber,andrew.weber@company.com,HR,Firewall_Rule_Exception,Business requirement for development,21-02-2026,15-10-2026,165,Yuki Jang,Revoked,High,False
+EXC00387,Neha Thomas,neha.thomas@company.com,Sales,Access_Exception,Business requirement for troubleshooting,20-06-2025,21-03-2027,142,Matthew Das,Revoked,High,False
+EXC00388,James Garcia,james.garcia@company.com,Sales,MFA_Exemption,Business requirement for testing,13-12-2025,28-12-2026,192,Xiulan Burke,Expired,Low,False
+EXC00389,Paul Russo,paul.russo@company.com,Operations,MFA_Exemption,Business requirement for maintenance,20-06-2025,08-04-2026,7,Isha Guo,Pending_Review,Critical,False
+EXC00390,Jonathan Rao,jonathan.rao@company.com,Sales,Firewall_Rule_Exception,Business requirement for compliance,19-05-2025,15-03-2027,102,Amitabh Martinez,Expiring_Soon,Medium,False
+EXC00391,Isha Park,isha.park@company.com,Finance,Data_Export_Exception,Business requirement for troubleshooting,13-12-2025,06-11-2026,150,Nadia Xu,Pending_Review,Medium,True
+EXC00392,Kevin Pillai,kevin.pillai@company.com,IT,Data_Export_Exception,Business requirement for compliance,23-03-2026,02-11-2026,268,Sofia Esposito,Pending_Review,Medium,True
+EXC00393,Karan Petit,karan.petit@company.com,IT,Firewall_Rule_Exception,Business requirement for compliance,10-11-2025,02-09-2026,59,Brian Schneider,Expiring_Soon,High,False
+EXC00394,David Moore,david.moore@company.com,Security,Data_Export_Exception,Business requirement for compliance,27-01-2026,18-06-2026,44,Nicholas Thomas,Pending_Review,Medium,False
+EXC00395,Varun Ghosh,varun.ghosh@company.com,Sales,Encryption_Waiver,Business requirement for maintenance,13-06-2025,18-08-2026,339,Larry Schulz,Expired,Low,False
+EXC00396,William Dubois,william.dubois@company.com,Operations,Firewall_Rule_Exception,Business requirement for development,12-10-2025,25-04-2026,302,David Gupta,Revoked,Critical,False
+EXC00397,Jonathan Fischer,jonathan.fischer@company.com,Security,Data_Export_Exception,Business requirement for testing,06-06-2025,12-03-2027,102,Kenneth Fischer,Revoked,Medium,False
+EXC00398,Michael Rossi,michael.rossi@company.com,Finance,Firewall_Rule_Exception,Business requirement for maintenance,24-02-2026,03-12-2026,358,Sophia Xu,Active,High,False
+EXC00399,Isha Sanchez,isha.sanchez@company.com,Finance,Access_Exception,Business requirement for troubleshooting,29-10-2025,18-02-2027,316,Matthew Bhat,Pending_Review,High,False
+EXC00400,James Reilly,james.reilly@company.com,Sales,Access_Exception,Emergency operational need,05-12-2025,05-11-2026,335,Jonathan Becker,Pending_Review,Medium,True
+EXC00401,Anjali Sanchez,anjali.sanchez@company.com,Operations,Firewall_Rule_Exception,Emergency operational need,09-11-2025,23-04-2026,165,Donald Ramirez,Pending_Review,High,False
+EXC00402,Varun Reddy,varun.reddy@company.com,Sales,Password_Policy_Exception,Business requirement for maintenance window,21-05-2025,20-07-2025,60,Aisha Gonzalez,Pending_Review,Medium,False
+EXC00403,Zainab Wilson,zainab.wilson@company.com,Sales,MFA_Exemption,Compliance testing exception,11-06-2025,19-07-2025,38,Matthew Ramirez,Expiring_Soon,Medium,False
+EXC00404,Nisha Iyer,nisha.iyer@company.com,HR,Encryption_Waiver,Vendor integration requirement,21-07-2025,05-02-2026,199,Jonathan Yang,Expired,Medium,True
+EXC00405,Pooja Schneider,pooja.schneider@company.com,IT,MFA_Exemption,Business requirement for maintenance window,06-10-2025,24-12-2025,79,Jonathan White,Revoked,Medium,False
+EXC00406,Leila Connor,leila.connor@company.com,Finance,Data_Export_Exception,Business requirement for maintenance window,03-08-2025,09-10-2025,67,Priya Gonzalez,Expiring_Soon,High,False
+EXC00407,Nikhil Martin,nikhil.martin@company.com,IT,Encryption_Waiver,Vendor integration requirement,25-11-2025,24-08-2026,272,Amara Brown,Expired,Medium,True
+EXC00408,Eric Rao,eric.rao@company.com,HR,Access_Exception,Emergency operational need,16-06-2025,26-05-2026,344,Steven Sanchez,Expired,Medium,False
+EXC00409,Matthew Wang,matthew.wang@company.com,Finance,MFA_Exemption,Third-party audit access,28-11-2025,04-02-2026,68,George Jackson,Expired,Medium,True
+EXC00410,James Brown,james.brown@company.com,Finance,Firewall_Rule_Exception,Vendor integration requirement,16-09-2025,17-04-2026,213,David Anderson,Expiring_Soon,High,False
+EXC00411,Mark Liu,mark.liu@company.com,Finance,Password_Policy_Exception,Legacy system incompatibility,29-09-2025,21-09-2026,357,Akshay Hernandez,Revoked,Medium,True
+EXC00412,Harsh Patel,harsh.patel@company.com,IT,Data_Export_Exception,Legacy system incompatibility,23-12-2025,17-03-2026,84,Thomas Miller,Revoked,Medium,True
+EXC00413,Brian Rao,brian.rao@company.com,Operations,MFA_Exemption,Business requirement for maintenance window,02-06-2025,24-04-2026,326,Rohan Davis,Revoked,High,False
+EXC00414,Deepika Kumar,deepika.kumar@company.com,Finance,Encryption_Waiver,Compliance testing exception,16-12-2025,10-08-2026,237,Elena Kim,Expired,Medium,False
+EXC00415,Thomas Murphy,thomas.murphy@company.com,Sales,Password_Policy_Exception,Business requirement for maintenance window,12-11-2025,25-05-2026,194,Ronald Jang,Expiring_Soon,Medium,False
+EXC00416,Timothy White,timothy.white@company.com,Sales,MFA_Exemption,Legacy system incompatibility,04-06-2025,12-06-2025,8,David Fischer,Expiring_Soon,High,True
+EXC00417,James Perez,james.perez@company.com,Sales,Encryption_Waiver,Emergency operational need,20-10-2025,28-06-2026,251,Kenneth Pillai,Revoked,High,True
+EXC00418,Matthew Gonzalez,matthew.gonzalez@company.com,IT,MFA_Exemption,Vendor integration requirement,26-11-2025,14-06-2026,200,Jacob Wang,Active,Low,False
+EXC00419,Mark Liu,mark.liu@company.com,Security,Access_Exception,Business requirement for maintenance window,22-11-2025,24-12-2025,32,Sanjana Perez,Pending_Review,High,True
+EXC00420,Matthew Iyer,matthew.iyer@company.com,Operations,Data_Export_Exception,Business requirement for maintenance window,28-05-2025,24-09-2025,119,Sophia Nair,Pending_Review,Medium,True
+EXC00421,Richard Fischer,richard.fischer@company.com,Finance,Encryption_Waiver,Vendor integration requirement,03-05-2025,30-04-2026,362,Maria Lim,Expired,Low,False
+EXC00422,Joseph Wilson,joseph.wilson@company.com,Operations,Access_Exception,Business requirement for maintenance window,21-08-2025,28-04-2026,250,Jeffrey Anderson,Revoked,Medium,False
+EXC00423,Meera Nair,meera.nair@company.com,Finance,Firewall_Rule_Exception,Compliance testing exception,19-10-2025,06-04-2026,169,Aisha Young,Revoked,High,False
+EXC00424,Riya Guo,riya.guo@company.com,Operations,Firewall_Rule_Exception,Emergency operational need,19-10-2025,08-06-2026,232,Edward Anderson,Expired,Critical,False
+EXC00425,Arjun Xu,arjun.xu@company.com,IT,Data_Export_Exception,Emergency operational need,27-07-2025,15-01-2026,172,Ryan Rodriguez,Revoked,Low,False
+EXC00426,Sofia Brown,sofia.brown@company.com,HR,Encryption_Waiver,Compliance testing exception,26-07-2025,20-02-2026,209,Rohan Bhat,Revoked,Low,False
+EXC00427,James Bhat,james.bhat@company.com,Security,Data_Export_Exception,Compliance testing exception,24-04-2025,11-07-2025,78,Matthew Fischer,Expiring_Soon,Medium,False
+EXC00428,Thomas Hernandez,thomas.hernandez@company.com,Operations,Encryption_Waiver,Legacy system incompatibility,21-12-2025,26-09-2026,279,Zainab Clark,Revoked,Low,False
+EXC00429,Sofia Schneider,sofia.schneider@company.com,Finance,Firewall_Rule_Exception,Business requirement for maintenance window,11-08-2025,26-06-2026,319,Eric Chen,Pending_Review,High,True
+EXC00430,Elena Liu,elena.liu@company.com,Finance,Firewall_Rule_Exception,Emergency operational need,10-01-2026,28-06-2026,169,Donald Williams,Active,Medium,False
+EXC00431,Jonathan Sharma,jonathan.sharma@company.com,IT,Firewall_Rule_Exception,Legacy system incompatibility,18-08-2025,28-10-2025,71,Pooja Wang,Revoked,High,False
+EXC00432,Matthew Sullivan,matthew.sullivan@company.com,IT,Password_Policy_Exception,Vendor integration requirement,02-06-2025,24-09-2025,114,Rajesh Bhat,Revoked,High,True
+EXC00433,Thomas Lopez,thomas.lopez@company.com,Finance,Password_Policy_Exception,Emergency operational need,01-12-2025,09-04-2026,129,Shruti Jo,Revoked,High,True
+EXC00434,Aisha Williams,aisha.williams@company.com,IT,Encryption_Waiver,Emergency operational need,08-12-2025,07-07-2026,211,Richard Martinez,Active,Medium,False
+EXC00435,Michael Jackson,michael.jackson@company.com,HR,Access_Exception,Legacy system incompatibility,19-06-2025,16-03-2026,270,Harsh Chen,Expired,Low,False
+EXC00436,Aisha Huang,aisha.huang@company.com,Finance,Encryption_Waiver,Vendor integration requirement,23-08-2025,30-08-2025,7,Zainab Jang,Revoked,High,False
+EXC00437,Rohan O'Brien,rohan.o'brien@company.com,Sales,MFA_Exemption,Emergency operational need,04-07-2025,11-01-2026,191,Raja Liu,Expiring_Soon,Critical,True
+EXC00438,Jonathan Kelly,jonathan.kelly@company.com,IT,Firewall_Rule_Exception,Legacy system incompatibility,02-07-2025,25-09-2025,85,Jason O'Brien,Expiring_Soon,Medium,False
+EXC00439,Aisha Harris,aisha.harris@company.com,IT,Access_Exception,Emergency operational need,21-08-2025,21-03-2026,212,Xiulan Verma,Revoked,High,True
+EXC00440,Stephen Weber,stephen.weber@company.com,Security,Firewall_Rule_Exception,Emergency operational need,23-10-2025,03-04-2026,162,Deepika Jo,Pending_Review,High,False
+EXC00441,Kevin Guo,kevin.guo@company.com,HR,Firewall_Rule_Exception,Emergency operational need,06-10-2025,12-01-2026,98,Amitabh Garcia,Revoked,Low,False
+EXC00442,Priya Hernandez,priya.hernandez@company.com,Security,Data_Export_Exception,Emergency operational need,09-09-2025,26-08-2026,351,Xiulan Becker,Revoked,Medium,True
+EXC00443,Harsh Hernandez,harsh.hernandez@company.com,Operations,Encryption_Waiver,Vendor integration requirement,26-06-2025,25-07-2025,29,Kevin Burke,Expired,Medium,True
+EXC00444,Yuki Hwang,yuki.hwang@company.com,Operations,Firewall_Rule_Exception,Vendor integration requirement,19-06-2025,12-01-2026,207,Michael Sanchez,Expired,Medium,False
+EXC00445,Robert Li,robert.li@company.com,Finance,MFA_Exemption,Business requirement for maintenance window,13-12-2025,04-07-2026,203,Priya Park,Expiring_Soon,Medium,True
+EXC00446,Amitabh Schmidt,amitabh.schmidt@company.com,Operations,Firewall_Rule_Exception,Vendor integration requirement,06-09-2025,11-12-2025,96,Neha Taylor,Expired,Medium,False
+EXC00447,Andrew Mishra,andrew.mishra@company.com,Finance,Access_Exception,Vendor integration requirement,26-11-2025,22-12-2025,26,Riya Miller,Active,High,True
+EXC00448,Ronald Murphy,ronald.murphy@company.com,Finance,Encryption_Waiver,Compliance testing exception,02-08-2025,07-04-2026,248,William Robinson,Active,High,False
+EXC00449,Paul Lim,paul.lim@company.com,Security,Firewall_Rule_Exception,Business requirement for maintenance window,15-12-2025,14-07-2026,211,Xiulan Kelly,Pending_Review,Medium,True
+EXC00450,Charles Fischer,charles.fischer@company.com,Sales,Access_Exception,Business requirement for maintenance window,01-07-2025,12-11-2025,134,Rajesh Jones,Expired,Critical,False
+EXC00451,Matthew Kumar,matthew.kumar@company.com,Sales,Password_Policy_Exception,Legacy system incompatibility,19-12-2025,08-06-2026,171,Anjali Murphy,Pending_Review,Medium,False
+EXC00452,Jason Jo,jason.jo@company.com,Sales,Firewall_Rule_Exception,Third-party audit access,09-09-2025,08-04-2026,211,Nicholas Park,Active,High,False
+EXC00453,Isha Williams,isha.williams@company.com,IT,Firewall_Rule_Exception,Compliance testing exception,18-01-2026,14-04-2026,86,Michael Moore,Pending_Review,Medium,False
+EXC00454,Andrew Verma,andrew.verma@company.com,HR,Encryption_Waiver,Emergency operational need,16-06-2025,26-07-2025,40,David Li,Active,Low,False
+EXC00455,Edward Garcia,edward.garcia@company.com,Finance,Data_Export_Exception,Third-party audit access,01-01-2026,09-09-2026,251,Leila Huang,Revoked,Low,False
+EXC00456,Timothy Brown,timothy.brown@company.com,HR,Encryption_Waiver,Business requirement for maintenance window,23-10-2025,13-05-2026,202,Stephen Nair,Active,Low,False
+EXC00457,Anjali Reddy,anjali.reddy@company.com,IT,Firewall_Rule_Exception,Vendor integration requirement,13-10-2025,20-12-2025,68,Isha Patel,Expiring_Soon,Low,False
+EXC00458,Kenneth Harris,kenneth.harris@company.com,Sales,Password_Policy_Exception,Compliance testing exception,06-07-2025,06-05-2026,304,Harsh Yang,Revoked,Medium,True
+EXC00459,Steven Choi,steven.choi@company.com,Operations,Firewall_Rule_Exception,Legacy system incompatibility,22-11-2025,29-03-2026,127,Kevin Thomas,Expired,Low,True
+EXC00460,Nisha Wilson,nisha.wilson@company.com,Security,Firewall_Rule_Exception,Third-party audit access,20-08-2025,17-01-2026,150,Gary Wilson,Active,Critical,False
+EXC00461,Larry Taylor,larry.taylor@company.com,HR,Data_Export_Exception,Compliance testing exception,30-08-2025,25-03-2026,207,Sophia Nair,Active,Low,True
+EXC00462,Charles Jang,charles.jang@company.com,HR,Data_Export_Exception,Business requirement for maintenance window,24-07-2025,10-11-2025,109,Harsh Iyer,Expiring_Soon,Low,False
+EXC00463,Sophia Rao,sophia.rao@company.com,HR,MFA_Exemption,Business requirement for maintenance window,27-04-2025,14-04-2026,352,Thomas Harris,Pending_Review,Medium,False
+EXC00464,Brian Singh,brian.singh@company.com,HR,Password_Policy_Exception,Emergency operational need,04-12-2025,24-04-2026,141,Jeffrey Quinn,Expiring_Soon,Low,False
+EXC00465,Timothy Li,timothy.li@company.com,Finance,Data_Export_Exception,Legacy system incompatibility,20-11-2025,27-09-2026,311,Ronald Martin,Expiring_Soon,Medium,False
+EXC00466,Nisha Choi,nisha.choi@company.com,Security,Firewall_Rule_Exception,Business requirement for maintenance window,28-07-2025,27-05-2026,303,Shruti Connor,Pending_Review,High,True
+EXC00467,Priya Nair,priya.nair@company.com,Finance,Data_Export_Exception,Third-party audit access,28-11-2025,13-01-2026,46,Harsh Sharma,Revoked,Low,False
+EXC00468,Amitabh Harris,amitabh.harris@company.com,IT,Data_Export_Exception,Emergency operational need,09-05-2025,20-02-2026,287,David Wagner,Revoked,Low,False
+EXC00469,James Schneider,james.schneider@company.com,IT,Encryption_Waiver,Legacy system incompatibility,29-12-2025,08-07-2026,191,Pooja Pillai,Pending_Review,Low,False
+EXC00470,Priya Jo,priya.jo@company.com,HR,Data_Export_Exception,Compliance testing exception,02-10-2025,09-02-2026,130,Joshua Bhat,Revoked,Critical,False
+EXC00471,Edward Kim,edward.kim@company.com,IT,Password_Policy_Exception,Compliance testing exception,12-07-2025,07-06-2026,330,Kevin Guo,Pending_Review,Medium,False
+EXC00472,William Connor,william.connor@company.com,HR,Encryption_Waiver,Emergency operational need,11-11-2025,05-02-2026,86,Meera Perez,Pending_Review,Medium,False
+EXC00473,Steven Moore,steven.moore@company.com,Operations,MFA_Exemption,Third-party audit access,23-12-2025,23-08-2026,243,David Liu,Revoked,High,True
+EXC00474,Nadia Sharma,nadia.sharma@company.com,Security,Access_Exception,Vendor integration requirement,26-06-2025,03-03-2026,250,Kenneth Thompson,Active,High,False
+EXC00475,Steven Verma,steven.verma@company.com,Security,Password_Policy_Exception,Third-party audit access,06-10-2025,18-11-2025,43,Nadia Nair,Expiring_Soon,Low,False
+EXC00476,Steven Wang,steven.wang@company.com,Sales,Encryption_Waiver,Third-party audit access,19-11-2025,05-02-2026,78,Daniel Lim,Expired,Medium,True
+EXC00477,Kevin Thompson,kevin.thompson@company.com,IT,Encryption_Waiver,Vendor integration requirement,03-12-2025,12-03-2026,99,Jacob Young,Active,Low,False
+EXC00478,Anjali Kim,anjali.kim@company.com,IT,MFA_Exemption,Vendor integration requirement,11-09-2025,11-03-2026,181,Robert Li,Expired,High,False
+EXC00479,Ronald Williams,ronald.williams@company.com,Finance,MFA_Exemption,Vendor integration requirement,11-10-2025,26-07-2026,288,Pooja Thompson,Revoked,Medium,True
+EXC00480,Diya Schneider,diya.schneider@company.com,Security,Password_Policy_Exception,Compliance testing exception,30-06-2025,18-11-2025,141,Anjali Wagner,Revoked,High,True
+EXC00481,Gary Reilly,gary.reilly@company.com,IT,Data_Export_Exception,Business requirement for maintenance window,15-05-2025,02-02-2026,263,Rajesh Miller,Pending_Review,High,False
+EXC00482,Robert Liu,robert.liu@company.com,Security,Data_Export_Exception,Vendor integration requirement,17-10-2025,03-01-2026,78,Brian White,Expiring_Soon,Low,False
+EXC00483,Diya Reilly,diya.reilly@company.com,Sales,Access_Exception,Vendor integration requirement,21-09-2025,05-02-2026,137,Brian Jang,Revoked,Medium,False
+EXC00484,Deepika Davis,deepika.davis@company.com,Operations,Firewall_Rule_Exception,Emergency operational need,12-11-2025,02-05-2026,171,Rajesh Patel,Expiring_Soon,Medium,False
+EXC00485,Fatima Guo,fatima.guo@company.com,Security,Data_Export_Exception,Emergency operational need,27-04-2025,29-08-2025,124,Mark Jones,Active,Low,False
+EXC00486,Nicholas Martin,nicholas.martin@company.com,HR,Password_Policy_Exception,Legacy system incompatibility,03-11-2025,06-12-2025,33,Charles Sharma,Expiring_Soon,High,False
+EXC00487,Raja Jang,raja.jang@company.com,Security,Data_Export_Exception,Vendor integration requirement,05-09-2025,08-12-2025,94,Raja Park,Active,High,True
+EXC00488,James Nair,james.nair@company.com,HR,Access_Exception,Compliance testing exception,08-01-2026,22-02-2026,45,Pooja Martinez,Pending_Review,Medium,False
+EXC00489,Riya Connor,riya.connor@company.com,Security,MFA_Exemption,Emergency operational need,11-09-2025,14-08-2026,337,Sophia Rao,Active,High,False
+EXC00490,Larry Patel,larry.patel@company.com,HR,Access_Exception,Emergency operational need,17-08-2025,27-09-2025,41,Stephen Garcia,Active,High,False
+EXC00491,Kenneth White,kenneth.white@company.com,HR,Password_Policy_Exception,Compliance testing exception,26-08-2025,29-09-2025,34,Gary He,Expiring_Soon,High,False
+EXC00492,Sanjana Garcia,sanjana.garcia@company.com,IT,MFA_Exemption,Business requirement for maintenance window,22-05-2025,11-03-2026,293,Daniel Burke,Expiring_Soon,High,False
+EXC00493,Maria Martin,maria.martin@company.com,Security,Password_Policy_Exception,Legacy system incompatibility,31-05-2025,31-07-2025,61,Nicholas Brown,Expiring_Soon,Medium,False
+EXC00494,Brian Iyer,brian.iyer@company.com,Sales,Access_Exception,Third-party audit access,25-12-2025,11-07-2026,198,Riya Williams,Revoked,High,False
+EXC00495,Donald Kim,donald.kim@company.com,Sales,Data_Export_Exception,Compliance testing exception,26-06-2025,07-07-2025,11,Anthony Kim,Expired,Medium,False
+EXC00496,Eric Choi,eric.choi@company.com,Sales,MFA_Exemption,Legacy system incompatibility,10-12-2025,22-06-2026,194,Vikram Lopez,Pending_Review,Medium,False
+EXC00497,Sanjana Jones,sanjana.jones@company.com,HR,Password_Policy_Exception,Business requirement for maintenance window,29-11-2025,18-02-2026,81,Zainab Anderson,Expiring_Soon,High,False
+EXC00498,Karan Wilson,karan.wilson@company.com,IT,Encryption_Waiver,Third-party audit access,09-06-2025,09-04-2026,304,Thomas Han,Expiring_Soon,High,False
+EXC00499,Amara Connor,amara.connor@company.com,IT,Data_Export_Exception,Emergency operational need,14-09-2025,05-05-2026,233,Michael Becker,Revoked,High,True
+EXC00500,Nicholas Das,nicholas.das@company.com,HR,Data_Export_Exception,Emergency operational need,25-10-2025,20-08-2026,299,Christopher Lewis,Expired,Medium,False
+EXC00501,Anthony Lee,anthony.lee@company.com,Security,Encryption_Waiver,Vendor integration requirement,22-11-2025,25-06-2026,215,Neha Liu,Expiring_Soon,High,True
+EXC00502,Daniel Lee,daniel.lee@company.com,Finance,Access_Exception,Compliance testing exception,01-11-2025,25-10-2026,358,Aisha Martin,Revoked,Low,False
+EXC00503,Michael Singh,michael.singh@company.com,Operations,Encryption_Waiver,Emergency operational need,24-08-2025,30-07-2026,340,Donald Sharma,Expiring_Soon,Critical,False
+EXC00504,Rohan Lewis,rohan.lewis@company.com,IT,Encryption_Waiver,Vendor integration requirement,13-06-2025,20-07-2025,37,Brian Kang,Active,Critical,True
+EXC00505,Anthony Guo,anthony.guo@company.com,Security,Data_Export_Exception,Emergency operational need,09-05-2025,08-10-2025,152,Kevin Iyer,Active,Medium,True
+EXC00506,Elena Sullivan,elena.sullivan@company.com,Finance,Encryption_Waiver,Emergency operational need,25-07-2025,01-01-2026,160,Richard Martin,Pending_Review,High,False
+EXC00507,Joseph Mishra,joseph.mishra@company.com,HR,Password_Policy_Exception,Legacy system incompatibility,02-06-2025,03-04-2026,305,Robert Martinez,Expired,Medium,False
+EXC00508,Aditya Pillai,aditya.pillai@company.com,HR,Password_Policy_Exception,Third-party audit access,16-11-2025,23-05-2026,188,Leila Muller,Expired,Critical,False
+EXC00509,Kevin Chen,kevin.chen@company.com,HR,Access_Exception,Third-party audit access,30-09-2025,17-12-2025,78,Arjun Wilson,Pending_Review,Medium,False
+EXC00510,Andrew Wagner,andrew.wagner@company.com,Finance,Data_Export_Exception,Business requirement for maintenance window,09-12-2025,30-03-2026,111,Maria Thompson,Expiring_Soon,High,True
+EXC00511,Christopher Moore,christopher.moore@company.com,Security,Access_Exception,Third-party audit access,24-09-2025,28-02-2026,157,Thomas Williams,Expiring_Soon,Medium,False
+EXC00512,Donald O'Brien,donald.o'brien@company.com,Operations,Access_Exception,Business requirement for maintenance window,26-06-2025,06-07-2025,10,Aditya Taylor,Pending_Review,Medium,False
+EXC00513,Jeffrey Garcia,jeffrey.garcia@company.com,Finance,MFA_Exemption,Vendor integration requirement,19-09-2025,10-01-2026,113,Stephen Davis,Active,High,True
+EXC00514,Sophia Choi,sophia.choi@company.com,Security,MFA_Exemption,Emergency operational need,07-08-2025,21-06-2026,318,Jonathan Jo,Pending_Review,Low,False
+EXC00515,Ronald Huang,ronald.huang@company.com,Security,Password_Policy_Exception,Legacy system incompatibility,27-12-2025,06-09-2026,253,Larry Burke,Expired,Medium,False
+EXC00516,Akshay Gupta,akshay.gupta@company.com,HR,Encryption_Waiver,Legacy system incompatibility,26-06-2025,16-10-2025,112,Rohan Martinez,Pending_Review,High,True
+EXC00517,Donald Quinn,donald.quinn@company.com,Finance,Access_Exception,Third-party audit access,08-05-2025,28-10-2025,173,Brian Jackson,Revoked,High,False
+EXC00518,Diya Park,diya.park@company.com,Operations,MFA_Exemption,Emergency operational need,06-12-2025,14-06-2026,190,Pooja Ramirez,Expiring_Soon,High,False
+EXC00519,Leila Garcia,leila.garcia@company.com,Finance,Encryption_Waiver,Compliance testing exception,01-10-2025,12-03-2026,162,Amara Gupta,Revoked,Medium,False
+EXC00520,Donald Jones,donald.jones@company.com,Security,Encryption_Waiver,Compliance testing exception,26-07-2025,28-03-2026,245,Harsh Muller,Expiring_Soon,Critical,False
+EXC00521,Jason Kelly,jason.kelly@company.com,Operations,Access_Exception,Compliance testing exception,17-07-2025,25-10-2025,100,Larry Huang,Expiring_Soon,High,True
+EXC00522,Larry Li,larry.li@company.com,Security,Firewall_Rule_Exception,Vendor integration requirement,28-10-2025,04-09-2026,311,Kevin Wagner,Expired,High,True
+EXC00523,Jacob Singh,jacob.singh@company.com,Finance,Data_Export_Exception,Vendor integration requirement,16-12-2025,17-08-2026,244,Robert Sullivan,Active,Medium,True
+EXC00524,Raja Ghosh,raja.ghosh@company.com,Sales,MFA_Exemption,Vendor integration requirement,16-06-2025,27-09-2025,103,Meera Patel,Revoked,High,False
+EXC00525,James Das,james.das@company.com,Security,MFA_Exemption,Third-party audit access,04-12-2025,26-03-2026,112,Elena Johnson,Expiring_Soon,Medium,False
+EXC00526,Vikram Williams,vikram.williams@company.com,Operations,Access_Exception,Third-party audit access,13-08-2025,13-01-2026,153,Fatima Brown,Active,Low,False
+EXC00527,George Mishra,george.mishra@company.com,Operations,Data_Export_Exception,Legacy system incompatibility,29-11-2025,25-02-2026,88,Fatima Reilly,Revoked,Low,True
+EXC00528,Nadia Li,nadia.li@company.com,IT,MFA_Exemption,Emergency operational need,19-10-2025,07-08-2026,292,Nadia Sun,Expiring_Soon,Low,False
+EXC00529,Ryan Jones,ryan.jones@company.com,Security,Firewall_Rule_Exception,Vendor integration requirement,03-01-2026,15-09-2026,255,Donald Singh,Pending_Review,High,False
+EXC00530,Rohan Choi,rohan.choi@company.com,IT,MFA_Exemption,Business requirement for maintenance window,25-08-2025,22-12-2025,119,Mark Becker,Revoked,Low,False
+EXC00531,Ronald Han,ronald.han@company.com,IT,Password_Policy_Exception,Third-party audit access,15-11-2025,09-01-2026,55,Riya Chen,Revoked,Critical,False
+EXC00532,Yuki Jang,yuki.jang@company.com,Operations,Access_Exception,Business requirement for maintenance window,09-12-2025,12-04-2026,124,Zainab Burke,Revoked,High,True
+EXC00533,Nikhil Williams,nikhil.williams@company.com,IT,MFA_Exemption,Business requirement for maintenance window,17-11-2025,28-12-2025,41,Andrew Kang,Expired,High,False
+EXC00534,Daniel Pillai,daniel.pillai@company.com,Finance,Password_Policy_Exception,Business requirement for maintenance window,25-05-2025,11-10-2025,139,Joseph Schneider,Expiring_Soon,Medium,False
+EXC00535,Edward Fischer,edward.fischer@company.com,HR,MFA_Exemption,Business requirement for maintenance window,26-12-2025,17-01-2026,22,Maria Iyer,Pending_Review,Medium,True
+EXC00536,Ryan Mishra,ryan.mishra@company.com,IT,Access_Exception,Third-party audit access,29-11-2025,13-03-2026,104,Aditya Bhat,Active,Low,True
+EXC00537,Andrew Kelly,andrew.kelly@company.com,Security,Encryption_Waiver,Compliance testing exception,11-06-2025,15-09-2025,96,Deepika Moore,Pending_Review,Low,False
+EXC00538,Larry Reilly,larry.reilly@company.com,Sales,Password_Policy_Exception,Third-party audit access,08-05-2025,14-11-2025,190,Donald Burke,Expiring_Soon,High,False
+EXC00539,Sanjana Bhat,sanjana.bhat@company.com,Security,Firewall_Rule_Exception,Vendor integration requirement,16-10-2025,24-01-2026,100,Paul O'Brien,Pending_Review,Medium,False
+EXC00540,Ronald Rao,ronald.rao@company.com,Sales,Password_Policy_Exception,Emergency operational need,12-07-2025,25-06-2026,348,William Young,Active,High,True
+EXC00541,James Rao,james.rao@company.com,Security,Firewall_Rule_Exception,Business requirement for maintenance window,09-08-2025,03-05-2026,267,Isha Wang,Expiring_Soon,Medium,False
+EXC00542,James Becker,james.becker@company.com,Security,Password_Policy_Exception,Business requirement for maintenance window,28-11-2025,10-10-2026,316,Jason Hernandez,Expiring_Soon,High,False
+EXC00543,Jacob Lewis,jacob.lewis@company.com,Sales,Data_Export_Exception,Vendor integration requirement,06-05-2025,07-10-2025,154,Aisha Thompson,Active,High,True
+EXC00544,Brian Perez,brian.perez@company.com,Security,Access_Exception,Vendor integration requirement,09-10-2025,20-03-2026,162,Shruti Hernandez,Pending_Review,High,False
+EXC00545,George Moore,george.moore@company.com,Finance,Encryption_Waiver,Vendor integration requirement,18-10-2025,13-10-2026,360,Matthew Lee,Active,Low,False
+EXC00546,Christopher Guo,christopher.guo@company.com,Sales,Encryption_Waiver,Business requirement for maintenance window,07-05-2025,11-07-2025,65,Sanjana Quinn,Pending_Review,Medium,False
+EXC00547,Joshua Martin,joshua.martin@company.com,Operations,Password_Policy_Exception,Business requirement for maintenance window,11-05-2025,21-05-2025,10,Jason Huang,Revoked,Medium,False
+EXC00548,Steven Jones,steven.jones@company.com,IT,Data_Export_Exception,Vendor integration requirement,13-10-2025,03-03-2026,141,Amitabh Thomas,Active,High,False
+EXC00549,Joseph Wang,joseph.wang@company.com,Security,Data_Export_Exception,Emergency operational need,23-04-2025,15-07-2025,83,Sophia Kim,Expiring_Soon,Critical,True
+EXC00550,Ryan Ramirez,ryan.ramirez@company.com,Finance,MFA_Exemption,Emergency operational need,03-12-2025,13-08-2026,253,Brian Williams,Active,Medium,False
+EXC00551,Raja Gonzalez,raja.gonzalez@company.com,HR,Password_Policy_Exception,Compliance testing exception,21-06-2025,23-04-2026,306,Deepika Huang,Active,High,False
+EXC00552,Thomas Sharma,thomas.sharma@company.com,Operations,Firewall_Rule_Exception,Third-party audit access,13-06-2025,17-05-2026,338,Amitabh Patel,Pending_Review,Low,False
+EXC00553,Gary Xu,gary.xu@company.com,Sales,Encryption_Waiver,Compliance testing exception,06-10-2025,21-02-2026,138,Rajesh Lopez,Expiring_Soon,High,True
+EXC00554,Arjun Pillai,arjun.pillai@company.com,Finance,MFA_Exemption,Legacy system incompatibility,24-06-2025,30-10-2025,128,Michael Jo,Expiring_Soon,High,False
+EXC00555,Jacob Becker,jacob.becker@company.com,HR,Firewall_Rule_Exception,Compliance testing exception,04-09-2025,01-09-2026,362,Fatima Lopez,Active,Medium,True
+EXC00556,Kenneth Williams,kenneth.williams@company.com,Operations,Password_Policy_Exception,Business requirement for maintenance window,05-07-2025,17-05-2026,316,Robert Wang,Expired,Medium,True
+EXC00557,Jason White,jason.white@company.com,Finance,Firewall_Rule_Exception,Business requirement for maintenance window,12-12-2025,16-02-2026,66,Priya Sanchez,Expiring_Soon,Medium,False
+EXC00558,James Reilly,james.reilly@company.com,Finance,Password_Policy_Exception,Emergency operational need,02-10-2025,26-09-2026,359,Pooja Johnson,Expiring_Soon,Medium,False
+EXC00559,Neha Meyer,neha.meyer@company.com,Finance,Encryption_Waiver,Third-party audit access,21-06-2025,21-02-2026,245,Charles Connor,Revoked,High,False
+EXC00560,William Huang,william.huang@company.com,HR,Access_Exception,Legacy system incompatibility,25-10-2025,02-08-2026,281,Isha Singh,Pending_Review,High,False
+EXC00561,Isha Huang,isha.huang@company.com,IT,Firewall_Rule_Exception,Business requirement for maintenance window,26-10-2025,16-04-2026,172,William Kim,Active,Medium,False
+EXC00562,David Fischer,david.fischer@company.com,Security,Password_Policy_Exception,Business requirement for maintenance window,05-01-2026,06-07-2026,182,Timothy Weber,Expiring_Soon,Medium,False
+EXC00563,George Meyer,george.meyer@company.com,HR,Data_Export_Exception,Emergency operational need,13-10-2025,21-09-2026,343,Sophia Ghosh,Pending_Review,Medium,False
+EXC00564,Brian Gupta,brian.gupta@company.com,IT,Data_Export_Exception,Compliance testing exception,24-04-2025,19-01-2026,270,Joseph Burke,Pending_Review,Low,False
+EXC00565,Kevin Choi,kevin.choi@company.com,IT,Data_Export_Exception,Business requirement for maintenance window,03-05-2025,16-07-2025,74,Anthony Choi,Expiring_Soon,High,False
+EXC00566,David Taylor,david.taylor@company.com,HR,Access_Exception,Third-party audit access,30-04-2025,09-06-2025,40,Akshay Kang,Pending_Review,Medium,False
+EXC00567,Sanjana Yang,sanjana.yang@company.com,Operations,Firewall_Rule_Exception,Third-party audit access,04-07-2025,05-02-2026,216,Anjali Iyer,Expired,Low,True
+EXC00568,Ronald Clark,ronald.clark@company.com,Sales,Data_Export_Exception,Business requirement for maintenance window,18-08-2025,24-07-2026,340,Pooja Taylor,Pending_Review,Critical,False
+EXC00569,George Connor,george.connor@company.com,HR,Firewall_Rule_Exception,Third-party audit access,12-05-2025,06-04-2026,329,Pooja Rodriguez,Expiring_Soon,Medium,True
+EXC00570,Harsh Perez,harsh.perez@company.com,Operations,Encryption_Waiver,Third-party audit access,01-05-2025,22-08-2025,113,Diya Muller,Expired,High,False
+EXC00571,Anjali Hernandez,anjali.hernandez@company.com,IT,Password_Policy_Exception,Vendor integration requirement,11-10-2025,23-03-2026,163,David Robinson,Expired,High,False
+EXC00572,Zainab Patel,zainab.patel@company.com,Operations,Firewall_Rule_Exception,Emergency operational need,18-01-2026,26-03-2026,67,Jonathan Fischer,Expired,High,False
+EXC00573,Ronald Harris,ronald.harris@company.com,Sales,Password_Policy_Exception,Compliance testing exception,20-10-2025,25-12-2025,66,Edward Davis,Active,Low,False
+EXC00574,Eric Jackson,eric.jackson@company.com,IT,Password_Policy_Exception,Emergency operational need,11-09-2025,17-10-2025,36,Steven Jackson,Expired,High,False
+EXC00575,Nisha Sun,nisha.sun@company.com,Security,Firewall_Rule_Exception,Third-party audit access,27-06-2025,15-07-2025,18,Kenneth Quinn,Revoked,Low,False
+EXC00576,Anthony Reddy,anthony.reddy@company.com,Sales,Firewall_Rule_Exception,Emergency operational need,09-06-2025,07-10-2025,120,Joshua Kim,Expiring_Soon,Medium,False
+EXC00577,Xiulan Quinn,xiulan.quinn@company.com,Finance,Firewall_Rule_Exception,Compliance testing exception,09-05-2025,16-02-2026,283,Riya Verma,Active,Medium,False
+EXC00578,Jason Robinson,jason.robinson@company.com,Operations,Access_Exception,Compliance testing exception,09-10-2025,21-04-2026,194,Nikhil Sharma,Pending_Review,High,False
+EXC00579,Kevin Hwang,kevin.hwang@company.com,Operations,MFA_Exemption,Compliance testing exception,29-12-2025,25-01-2026,27,Jonathan Schneider,Expired,High,True
+EXC00580,Amara Johnson,amara.johnson@company.com,Operations,Password_Policy_Exception,Emergency operational need,01-08-2025,29-11-2025,120,Arjun Gupta,Expiring_Soon,High,False
+EXC00581,Anthony Rodriguez,anthony.rodriguez@company.com,Operations,Data_Export_Exception,Legacy system incompatibility,28-04-2025,17-08-2025,111,Matthew Chen,Expired,Medium,False
+EXC00582,David Hwang,david.hwang@company.com,Sales,Encryption_Waiver,Business requirement for maintenance window,29-07-2025,21-05-2026,296,Donald Garcia,Expired,High,True
+EXC00583,Ryan Burke,ryan.burke@company.com,IT,Access_Exception,Compliance testing exception,18-09-2025,11-01-2026,115,Sophia Rao,Active,Low,False
+EXC00584,Nisha Jones,nisha.jones@company.com,HR,MFA_Exemption,Business requirement for maintenance window,23-11-2025,24-06-2026,213,Pooja Lim,Expiring_Soon,Low,True
+EXC00585,Stephen Garcia,stephen.garcia@company.com,HR,Data_Export_Exception,Business requirement for maintenance window,24-07-2025,23-12-2025,152,Mark Gupta,Pending_Review,Medium,False
+EXC00586,Shruti Choi,shruti.choi@company.com,IT,Password_Policy_Exception,Compliance testing exception,23-07-2025,16-01-2026,177,Fatima Jang,Active,Critical,False
+EXC00587,David Smith,david.smith@company.com,HR,Access_Exception,Vendor integration requirement,11-05-2025,17-10-2025,159,Joseph Johnson,Expired,High,False
+EXC00588,Varun Yang,varun.yang@company.com,HR,Encryption_Waiver,Vendor integration requirement,20-06-2025,25-11-2025,158,Amara Smith,Active,Low,False
+EXC00589,Jeffrey Xu,jeffrey.xu@company.com,Operations,Access_Exception,Business requirement for maintenance window,20-10-2025,12-09-2026,327,Jason Huang,Revoked,Medium,False
+EXC00590,Sophia Lewis,sophia.lewis@company.com,Security,Firewall_Rule_Exception,Third-party audit access,02-01-2026,05-03-2026,62,Meera Ghosh,Expired,High,True
+EXC00591,Maria Moore,maria.moore@company.com,IT,Encryption_Waiver,Legacy system incompatibility,23-10-2025,23-03-2026,151,Akshay Kelly,Expiring_Soon,Medium,False
+EXC00592,Karan Connor,karan.connor@company.com,Security,MFA_Exemption,Vendor integration requirement,11-05-2025,07-08-2025,88,Steven Lee,Pending_Review,Medium,False
+EXC00593,Meera Rao,meera.rao@company.com,Finance,Encryption_Waiver,Compliance testing exception,20-10-2025,11-02-2026,114,James Patel,Expired,Low,True
+EXC00594,Ryan Smith,ryan.smith@company.com,IT,Firewall_Rule_Exception,Third-party audit access,18-05-2025,16-08-2025,90,Aditya Pillai,Expired,Low,True
+EXC00595,Eric He,eric.he@company.com,HR,Access_Exception,Legacy system incompatibility,06-10-2025,27-07-2026,294,Arjun Xu,Expiring_Soon,Low,True
+EXC00596,Nisha Han,nisha.han@company.com,HR,Data_Export_Exception,Third-party audit access,30-12-2025,14-04-2026,105,Meera Liu,Active,High,False
+EXC00597,Priya Connor,priya.connor@company.com,Finance,Access_Exception,Third-party audit access,16-06-2025,28-12-2025,195,Brian Das,Pending_Review,Medium,False
+EXC00598,Richard Han,richard.han@company.com,Sales,Access_Exception,Legacy system incompatibility,10-09-2025,22-11-2025,73,William Robinson,Expiring_Soon,High,False
+EXC00599,Elena Connor,elena.connor@company.com,Operations,Encryption_Waiver,Emergency operational need,15-06-2025,09-02-2026,239,Mark Jang,Expiring_Soon,Medium,False

@@ -1,0 +1,8 @@
+{
+  "Access_Exception": ["NIST AC-2", "NIST AC-6", "SOX ITGC"],
+  "Password_Policy_Exception": ["NIST IA-5"],
+  "Data_Export_Exception": ["GDPR Article 25", "NIST AC-2"],
+  "Firewall_Rule_Exception": ["CIS Control 9", "NIST SC-7"],
+  "Encryption_Waiver": ["GDPR Article 25", "PCI-DSS", "NIST SC-13"],
+  "MFA_Exemption": ["NIST IA-2", "PCI-DSS"]
+}

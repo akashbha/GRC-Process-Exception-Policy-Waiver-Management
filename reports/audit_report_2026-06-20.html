@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #212529;
+    padding: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  .header {
+    border-bottom: 3px solid #E30614;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  .header h1 {
+    font-size: 22px;
+    color: #1A1A2E;
+    margin: 0 0 4px 0;
+  }
+  .header p {
+    color: #6C757D;
+    margin: 0;
+    font-size: 11px;
+  }
+  .sg-badge {
+    background: #E30614;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    float: right;
+    margin-top: -30px;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .kpi-card {
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+  }
+  .kpi-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1A1A2E;
+  }
+  .kpi-label {
+    font-size: 10px;
+    color: #6C757D;
+    margin-top: 4px;
+  }
+  .kpi-card.critical { border-top: 4px solid #D32F2F; }
+  .kpi-card.high     { border-top: 4px solid #F57C00; }
+  .kpi-card.medium   { border-top: 4px solid #FBC02D; }
+  .kpi-card.normal   { border-top: 4px solid #1976D2; }
+  .section-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1A1A2E;
+    border-left: 4px solid #E30614;
+    padding-left: 10px;
+    margin: 20px 0 12px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 11px;
+  }
+  th {
+    background: #1A1A2E;
+    color: white;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  td { padding: 7px 10px; border-bottom: 1px solid #DEE2E6; }
+  tr:nth-child(even) { background: #F8F9FA; }
+  .risk-critical { color: #D32F2F; font-weight: bold; }
+  .risk-high     { color: #F57C00; font-weight: bold; }
+  .risk-medium   { color: #F57F17; }
+  .risk-low      { color: #388E3C; }
+  .recommendation {
+    background: #FFF8E1;
+    border-left: 4px solid #FBC02D;
+    padding: 8px 14px;
+    margin-bottom: 8px;
+    border-radius: 0 4px 4px 0;
+    font-size: 11px;
+  }
+  .audit-item {
+    padding: 6px 0;
+    border-bottom: 1px solid #F0F0F0;
+    font-size: 11px;
+  }
+  .check { color: #388E3C; font-weight: bold; }
+  .warn  { color: #F57C00; font-weight: bold; }
+  .footer {
+    margin-top: 40px;
+    border-top: 1px solid #DEE2E6;
+    padding-top: 12px;
+    font-size: 10px;
+    color: #6C757D;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <span class="sg-badge">SOCIETE GENERALE</span>
+  <h1>Exception Portfolio Audit Report</h1>
+  <p>Report Date: 2026-06-20 &nbsp;|&nbsp;
+     Period: 2025-06-20 to 2026-06-20 &nbsp;|&nbsp;
+     GRC Exception Management Platform v1.0</p>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi-card normal">
+    <div class="kpi-value">207</div>
+    <div class="kpi-label">Total Active Exceptions</div>
+  </div>
+  <div class="kpi-card critical">
+    <div class="kpi-value">82</div>
+    <div class="kpi-label">HIGH Risk (Immediate Action)</div>
+  </div>
+  <div class="kpi-card high">
+    <div class="kpi-value">30</div>
+    <div class="kpi-label">Expiring This Month</div>
+  </div>
+  <div class="kpi-card critical">
+    <div class="kpi-value">100</div>
+    <div class="kpi-label">Expired, Not Revoked</div>
+  </div>
+</div>
+
+<div class="section-title">Breakdown by Exception Category</div>
+<table>
+  <tr>
+    <th>Category</th>
+    <th>Active Count</th>
+    <th>Risk Profile</th>
+  </tr>
+  
+  <tr>
+    <td>Admin Access</td>
+    <td>42</td>
+    <td class="risk-critical
+                      ">
+      HIGH RISK
+      
+    </td>
+  </tr>
+  
+  <tr>
+    <td>Firewall Rule Open</td>
+    <td>51</td>
+    <td class="risk-medium
+                      ">
+      MEDIUM RISK
+      
+    </td>
+  </tr>
+  
+  <tr>
+    <td>Encryption Waiver</td>
+    <td>34</td>
+    <td class="risk-critical
+                      ">
+      HIGH RISK
+      
+    </td>
+  </tr>
+  
+  <tr>
+    <td>Data Access</td>
+    <td>33</td>
+    <td class="risk-high
+                      ">
+      HIGH/MEDIUM RISK
+      
+    </td>
+  </tr>
+  
+  <tr>
+    <td>Dev Environment</td>
+    <td>47</td>
+    <td class="risk-low">
+      LOW RISK
+    </td>
+  </tr>
+  
+</table>
+
+<div class="section-title">Top High-Risk Exceptions</div>
+<table>
+  <tr>
+    <th>ID</th><th>Type</th><th>Since</th>
+    <th>Age</th><th>Score</th><th>Action</th>
+  </tr>
+  
+  <tr>
+    <td>EXC-0023</td>
+    <td>Encryption Waiver</td>
+    <td>2026-01-19</td>
+    <td>152 days</td>
+    <td class="risk-medium">
+      0/100
+    </td>
+    <td>Review required</td>
+  </tr>
+  
+  <tr>
+    <td>EXC-0560</td>
+    <td>Dev Environment</td>
+    <td>2025-12-11</td>
+    <td>191 days</td>
+    <td class="risk-medium">
+      0/100
+    </td>
+    <td>Review required</td>
+  </tr>
+  
+  <tr>
+    <td>EXC-0102</td>
+    <td>Admin Access</td>
+    <td>2025-09-17</td>
+    <td>276 days</td>
+    <td class="risk-medium">
+      0/100
+    </td>
+    <td>Review required</td>
+  </tr>
+  
+  <tr>
+    <td>EXC-0259</td>
+    <td>Dev Environment</td>
+    <td>2026-04-12</td>
+    <td>69 days</td>
+    <td class="risk-medium">
+      0/100
+    </td>
+    <td>Review required</td>
+  </tr>
+  
+  <tr>
+    <td>EXC-0307</td>
+    <td>Dev Environment</td>
+    <td>2026-01-08</td>
+    <td>163 days</td>
+    <td class="risk-medium">
+      0/100
+    </td>
+    <td>Review required</td>
+  </tr>
+  
+</table>
+
+<div class="section-title">Recommendations</div>
+
+<div class="recommendation">→ Immediately revoke 100 expired exceptions still marked as ACTIVE.</div>
+
+<div class="recommendation">→ Schedule mandatory re-review for 82 HIGH risk active exceptions within 7 days.</div>
+
+<div class="recommendation">→ Review 86 long-running exceptions exceeding the 180-day policy maximum.</div>
+
+<div class="recommendation">→ Process renewal decisions for 30 exceptions expiring this month.</div>
+
+
+<div class="section-title">Audit Readiness</div>
+
+<div class="audit-item">
+  <span class="check">
+    ✓
+  </span>
+  &nbsp;All exceptions documented
+</div>
+
+<div class="audit-item">
+  <span class="check">
+    ✓
+  </span>
+  &nbsp;100% have approvals recorded
+</div>
+
+<div class="audit-item">
+  <span class="warn">
+    ⚠
+  </span>
+  &nbsp;100 exceptions overdue for review
+</div>
+
+<div class="audit-item">
+  <span class="warn">
+    ⚠
+  </span>
+  &nbsp;100 exceptions not revoked after expiry
+</div>
+
+
+<div class="footer">
+  Generated by GRC Exception Management Platform v1.0 &nbsp;|&nbsp;
+  Societe Generale Hackathon — PS1 &nbsp;|&nbsp;
+  2026-06-20
+</div>
+
+</body>
+</html>

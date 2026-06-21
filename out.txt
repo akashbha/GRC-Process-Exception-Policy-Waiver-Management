@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "D:\GRC\grc-exception-manager\test_pdf.py", line 11, in test
+    b = gen.generate_pdf_bytes()
+  File "D:\GRC\grc-exception-manager\src\pdf_generator.py", line 16, in generate_pdf_bytes
+    portfolio = LifecycleManager(self.db).get_portfolio_summary()
+  File "D:\GRC\grc-exception-manager\src\state_machine.py", line 959, in get_portfolio_summary
+    conn = self.db.get_connection()
+  File "D:\GRC\grc-exception-manager\src\database.py", line 97, in get_connection
+    pg_conn = psycopg2.connect(
+        database=result.path[1:],
+    ...<4 lines>...
+        cursor_factory=psycopg2.extras.DictCursor
+    )
+  File "C:\Users\ASUS\AppData\Roaming\Python\Python313\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+

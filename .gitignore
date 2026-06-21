@@ -1,0 +1,36 @@
+# Environment variables
+.env
+.env.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node/React
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Database files
+db/*.db
+db/*.sqlite3
+temp_*.py
+test_*.py
+*.tmp
+__pycache__/
+.env
+db/grc.db
