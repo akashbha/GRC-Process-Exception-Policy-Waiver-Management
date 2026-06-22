@@ -2,6 +2,10 @@
 
 **Societe Generale Hackathon — PS1**
 
+deployment
+
+https://grc-exception-manager.vercel.app/
+
 A comprehensive, full-stack enterprise platform designed to centralize, track, score, and audit security policy exceptions across an organization. 
 
 ## 🎯 The Problem
